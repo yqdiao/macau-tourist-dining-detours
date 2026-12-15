@@ -1,0 +1,87 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>游客用餐绕行决策 · 游记逐图核查</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#faf9f5;color:#202b2a;font:17px/1.85 system-ui,-apple-system,sans-serif}
+main,nav{max-width:990px;margin:auto;padding:0 5%}main{padding-bottom:5em}nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;padding-top:20px}
+a{color:#09675e;text-underline-offset:.25em}h1{font:700 clamp(24px,4vw,35px)/1.45 serif;margin:1.15em 0 .4em;letter-spacing:.02em}h2{margin-top:2.3em;padding-top:.7em;border-top:2px solid #185b53;color:#184e49;font-size:1.42em}h3{font-size:1.18em;margin:1.7em 0 .6em}p{margin:1em 0}blockquote{background:#e6f0ec;margin:1em 0;padding:.3em 1.4em;border-left:4px solid #09675e;font-weight:bold}table{width:100%;border-collapse:collapse;line-height:1.6;font-size:15px}td,th{text-align:left;vertical-align:top;padding:.7em;border-bottom:1px solid #bfcbc7}th{background:#e7eeec;color:#08483e}tr:nth-child(2n){background:#fff}td:first-child{min-width:115px}li{margin-bottom:8px}code{font-size:.9em}
+@media(max-width:670px){table{display:block;overflow:auto}td{min-width:174px}body{font-size:16px}}@media print{body{font-size:11pt;background:white}nav{display:none}table{font-size:10pt}tr,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}}
+</style><nav><a href="研究导航.html">研究主线与机制</a><a href="literature/文献检索.html">检索 58 条文献</a><a href="literature/证据索引.csv">证据表</a><a href="prompts/研究任务.md">研究提示词</a><a href="https://github.com/yqdiao/macau-tourist-dining-detours">私有 GitHub 仓库</a></nav><main><h1>游记逐图核查与用餐事件归属</h1>
+<h2>为什么选择 Skill 加本机脚本</h2>
+<p>如果由人看图，本机 App 或独立脚本可以不用大模型。需要模型逐张解释时，同模型、同输入图片、同分辨率和相近提示词的视觉成本相近。开发图形界面还需要额外编写和测试界面。本项目已有 Codex 与研究仓库，采用短 Skill 调用脚本，附可筛选的 HTML 查看页。没有同条件计费实测，不给出节省百分比。</p>
+<p>脚本负责找图、解码、校验、编号、导出和保留历史，不调用模型。模型需要实际看图。后续复核按 pending 和异常项处理，同一文件逐个保留出现位置。更改尺寸或重新压缩后指纹会不同，不能将文件数解释成游客独立决策数。</p>
+<h2>证据链</h2>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>留下的证据</th>
+<th>核对办法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>行程到原帖</td>
+<td>行程号、来源链接、最终链接、UTC 抓取时间、页面快照与 SHA-256</td>
+<td>与项目 01 表核对，更新时单独建版本</td>
+</tr>
+<tr>
+<td>原帖到图位</td>
+<td>封面或正文、正文序号、页面锚点、图块指纹、同块文字</td>
+<td>核对作者相册、正文图片和图块数，检查首尾及分页。静态页面之外的内容须另核</td>
+</tr>
+<tr>
+<td>图位到文件</td>
+<td>候选地址、实际读取地址、读取记录、尺寸、文件 SHA-256</td>
+<td>跳过延迟加载占位符，逐张解码。失败保留原位置</td>
+</tr>
+<tr>
+<td>文件到判读</td>
+<td>可见内容、图文关系、说明、判读时间、快照和文件指纹</td>
+<td>查看本地文件，展开原文并核对前后段。修改追加到 reviews.jsonl</td>
+</tr>
+<tr>
+<td>判读到研究结论</td>
+<td>独立事件标识或已有餐饮号、关联理由和局限</td>
+<td>单独核对时限、行动和归因，路网比较另接相同起终点</td>
+</tr>
+</tbody>
+</table>
+<h2>试跑结果</h2>
+<p>2026 年 12 月 15 日对 <a href="https://4travel.jp/travelogue/11443965">MAC-I067 原帖</a> 的作者相册进行一次全图位核读。正文图块 26、正文图片标签 26、正文定位锚点 26，另有封面 1，相册链接共 27。浏览器显示 26 个正文图块。快照内 27 个图位全部解码并由 AI 看图记录，待判读 0。图文关系初标为相符 16、补充 7、无法判断 4。未经独立研究者复编码。不同文件指纹共 27 个，封面与正文图 17 构图高度相似，不作两次到访处理。</p>
+<ul>
+<li><a href="https://4travel.jp/travelogue/11443965#photo_link_57796695">图 15</a> 是黄色教堂。文字在后半段才转到步行去祥记。<a href="https://4travel.jp/travelogue/11443965#photo_link_57797135">图 16</a> 为面食，<a href="https://4travel.jp/travelogue/11443965#photo_link_57797136">图 17</a> 为大三巴。结合前后叙述归入 MAC-M00096 的餐前、用餐与餐后。图像支持核查次序和场景。15 分钟是作者自述步行时长，不能推算其剩余预算。</li>
+<li><a href="https://4travel.jp/travelogue/11443965#photo_link_57797666">图 24</a> 的文字末尾提到前往玛嘉烈。<a href="https://4travel.jp/travelogue/11443965#photo_link_57797667">图 25</a> 可读 NATA 标牌，邻近文字还提及码头的蛋挞。此处只能认定画面出现蛋挞广告，具体拍摄门店待核。若单按就近店名匹配，可能将广告和消费归错店。</li>
+<li><a href="https://4travel.jp/travelogue/11443965#photo_link_57795969">图 1</a> 的面食来自赴澳前香港早餐的叙述，与澳门午餐分列。</li>
+</ul>
+<p>这次结果适用于本次页面快照。4travel 为主要适配平台，其他站点仅提取静态候选，仍须核对渲染后图数、分页、正文边界和外链相册。全项目 394 条行程尚未批量核读。</p>
+<h2>复现</h2>
+<p>安装后可直接给 Codex 下达指令“用 $post-photo-evidence 逐张核查 MAC-I376，先看画面再核对图注，给出正文、封面、未读和待核数量，生成本机核查页与 CSV”。<a href="skills/post-photo-evidence/SKILL.md">技能说明</a> 与 <a href="skills/post-photo-evidence/scripts/photos.py">脚本</a> 已收录。仅运行脚本会建立清单，视觉判读需要看图后另行填入。</p>
+<p>从仓库目录在本机复核此次结果，无需再次联网。</p>
+<p><code>sh
+python3 skills/post-photo-evidence/scripts/photos.py report --out .local/photo-audit/MAC-I067-v1</code></p>
+<p>只在本机保留原始页面、图片、证据明细和判读历史。请用 index.html 查看，page.html 是未净化的网页快照，仅供程序校验。下列 SHA-256 用于和该版本的本地记录比较。以后追加判读时，判读历史与导出的校验值会改变。校验只能核实内容一致性，不能独立证明拍摄时间或作者动机。</p>
+<table>
+<thead>
+<tr>
+<th>本机文件</th>
+<th>试跑版本 SHA-256</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>page.html</td>
+<td><code>dc5405581438b0f2ec50f32b6ba0418a72ea01223d0aefbb7f494c81aa86ce6f</code></td>
+</tr>
+<tr>
+<td>manifest.json</td>
+<td><code>6e25a76292bfd2c83121a67946d1720abc0335de6fece7afac0e96dff2a44825</code></td>
+</tr>
+<tr>
+<td>reviews.jsonl</td>
+<td><code>602a09c7fe5f5ab4b3c1ca481589273e439756290c83b6f1474c4b3ad5d111ed</code></td>
+</tr>
+<tr>
+<td>evidence.csv</td>
+<td><code>b7349041f88a4d5f1e294a7a607a798f0641223dbd2c4bf8c8bd924359fb7c92</code></td>
+</tr>
+</tbody>
+</table></main></html>
