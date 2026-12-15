@@ -1,0 +1,164 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>游客用餐绕行决策 · 引言初稿与研究设计</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#faf9f5;color:#202b2a;font:17px/1.85 system-ui,-apple-system,sans-serif}
+main,nav{max-width:990px;margin:auto;padding:0 5%}main{padding-bottom:5em}nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;padding-top:20px}
+a{color:#09675e;text-underline-offset:.25em}h1{font:700 clamp(24px,4vw,35px)/1.45 serif;margin:1.15em 0 .4em;letter-spacing:.02em}h2{margin-top:2.3em;padding-top:.7em;border-top:2px solid #185b53;color:#184e49;font-size:1.42em}h3{font-size:1.18em;margin:1.7em 0 .6em}p{margin:1em 0}blockquote{background:#e6f0ec;margin:1em 0;padding:.3em 1.4em;border-left:4px solid #09675e;font-weight:bold}table{width:100%;border-collapse:collapse;line-height:1.6;font-size:15px}td,th{text-align:left;vertical-align:top;padding:.7em;border-bottom:1px solid #bfcbc7}th{background:#e7eeec;color:#08483e}tr:nth-child(2n){background:#fff}td:first-child{min-width:115px}li{margin-bottom:8px}code{font-size:.9em}
+@media(max-width:670px){table{display:block;overflow:auto}td{min-width:174px}body{font-size:16px}}@media print{body{font-size:11pt;background:white}nav{display:none}table{font-size:10pt}tr,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}}
+</style><nav><a href="研究逻辑总览.html">研究逻辑总览</a><a href="研究导航.html">研究主线与机制</a><a href="引言与实证设计.html">最新引言与变量设计</a><a href="打开Overleaf项目.html">Overleaf 启动台</a><a href="literature/文献检索.html">检索 58 条文献</a><a href="literature/证据索引.csv">证据表</a><a href="prompts/研究任务.md">研究提示词</a><a href="https://github.com/yqdiao/macau-tourist-dining-detours">GitHub 仓库</a></nav><main><h1>时间约束下游客的用餐绕行决策研究——基于澳门历史城区公开游记与步行路网的分析</h1>
+<blockquote>
+<p><strong>版本与生成模型标注</strong>：本稿（对标 <em>Tourism Management</em> · 游客现场决策主线、三问六假设与双层因变量—自变量计量体系版，2026-12-15）由 <strong>Gemini 4 Carbon (Medium)</strong>（Google Antigravity）梳理生成。底层样本统计与 15 条引文页码均严格对照本仓库已核 PDF 索引与路网复算结果。</p>
+</blockquote>
+<h2>引言</h2>
+<p>在城市历史街区的连续步行游览中，游客常常需要在赶赴下一处景点、团队集合或返程接驳的时间约束下，决定去哪里吃一顿饭。面对周边街巷中的多家餐饮店铺，直觉认为赶时间的游客会优先选择离观光路线最近、额外步行最少的餐厅。然而，真实的游客现场用餐决策往往并非单纯的“就近原则”。一方面，少走路不等于快吃完：若主街顺路餐厅门口排起长队，游客拐进次级街巷选择出餐迅速的店铺，或将堂食改为外带边走边吃，多走几分钟反而更能按时赶到下一站。另一方面，选餐厅与定路线存在先后之分：同样在两处景点之间光顾一家顺路餐厅，有的游客是沿着既定观光路线临时就近觅食，有的游客则是出发前便锁定了心仪餐厅、为此主动压缩前序参观或将周边景点调整至餐前餐后。当游览时间受限时，游客究竟如何权衡步行绕行成本，又在什么条件下选择换店少走、改快取省时或调整观光游线？</p>
+<p>回答这一问题，首先需要明确空间绕行成本如何约束游客的餐厅选择决策。目的地内游客移动研究指出，受总游览时间预算约束的游客必须在移动耗时与活动停留之间分配时间，且对步行移动本身的体验评价存在差异[1]。时间地理学进一步表明，当前后两项活动的地点与时刻确定时，游客能否在中途嵌入另一项活动，取决于经由该地点增加的移动时间以及完成活动所需的最低时长[2]。既有观光行程与出行链研究已将游程时间预算、景点访问次序及片区餐饮供给纳入统一分析框架[3,4]，城市餐饮消费研究亦证实偏离原有通勤路线的新增出行时间会显著抑制消费者的餐厅到访概率[5]。然而，步行游客在多节点观光途中的选店决策不同于固定居住地与工作地两端的日常通勤。行人路径决策研究表明，行进中的个体并非仅按全程全局最优作一次性规划，而是基于当下所处位置作出局部即时反应[6]。一家餐厅可能紧邻游客上午走过的街段，但到用餐时刻游客早已步行至另一片区；此时直接影响游客是否前往该店的空间代价，是当餐前后相邻景点之间的即时步行绕行增量，而非全天游线最近处的最小偏离。厘清游客在当餐即时绕行与全天路线邻近之间的真实响应，是建立游客选店决策基准的前提。</p>
+<p>在空间绕行基准之上，更关键的问题是时间约束如何改变游客对绕行距离的权衡。旅游消费研究发现，时间压力会显著改变游客在旅途中的决策权衡方式，且其效应随消费情境与产品类型而异[7]；旅游饮食行为研究亦提示，应区分游客搜寻选餐的决策时间与实际完成一餐的执行时间[8]。在既有带时间窗的旅游路线规划研究中，不同餐厅的就餐时长通常被外生设定为固定常数[9]；但在真实决策中，游客完成一餐占用的总时间同时包含步行绕行、现场寻路、排队候餐与实际就餐四个部分。现场决策研究已记录到游客在途中获取新信息后临时生成或取消用餐计划的过程[10]，餐饮运营研究则证实较长的候餐等待会显著增加顾客放弃排队的概率并压缩就餐时长[11]。这意味着，面对后续活动的时间约束，游客并非只能通过“缩短步行绕行”来节省时间：当顺路近店面临排队等待不确定性，而稍远店铺具备快取出餐或外带属性（允许边走边吃，使就餐时间与后续步行移动重叠）时，非步行环节的时间节省可能缓冲甚至改变时间压力下游客对步行绕行的规避。</p>
+<p>进一步看，即使面对相近的绕行距离与时间压力，不同游客在冲突下的调整方向仍会出现明显分化：部分游客果断放弃原意向、改选顺路近店，另一部分游客却坚持前往目标餐厅并为此压缩观光安排。旅游饮食消费研究指出，食物在旅途中既可能是满足生理需求的常规补给，也可能是承载地方文化体验的核心出游动机[12]；但正如近期耦合移动定位与离散选择模型的研究所示，单纯的空间轨迹结果难以识别游客背后的决策动机与规划顺序[13]。从旅游消费者决策视角看，这种分化的根源在于游客事前餐饮承诺（pre-trip dining commitment）的强弱。当观光游线先定、游客在途中临时择餐时，餐厅的可替代性较高，时间约束主要促使游客在餐饮端作出妥协（换顺路店、改快取或放弃消费）；反之，当游客在行前已预约或明确锁定“专程必吃”餐厅时，放弃原店的体验损失显著提高，游客不仅对步行绕行表现出更高容忍度，还会将调整边际从餐饮端转向观光端，通过提前结束前序参观或重排后续景点来保住这一餐。</p>
+<p>基于上述游客决策逻辑，本文以世界文化遗产“澳门历史城区”为实证情境。议事亭前地、玫瑰圣母堂与大三巴牌坊等密集观光节点由历史街道与广场紧密串联[14]，主干游线餐饮与内巷特色老店交错分布，适合在连续步行尺度上检验游客的用餐绕行决策。围绕“时间约束下步行游客如何权衡绕行成本并作出餐饮选择与行程调整”这一核心问题，本文依次考察三个递进的研究问题：</p>
+<p>第一，在连续步行观光中，额外步行绕行时间在多大程度上抑制游客选择到访候选餐厅？相较于全天游线最近处的静态绕行距离，当餐前后相邻景点间的即时绕行时间能否更准确地解释游客的真实选店决策？</p>
+<p>第二，当游客面临后续活动的时间约束时，时间压力是否会强化其对步行绕行的规避？候选餐厅的快取与低候餐等待属性（免排队、快速出餐或支持外带）能否弱化时间约束下游客对步行绕行的敏感度，使游客以“节省候餐与堂食耗时”替代“少走绕路”？</p>
+<p>第三，游客的事前餐饮承诺（行前预约或专程必吃锁定，相对于游览途中临时择店）如何调节其对步行绕行成本的敏感度？当面临时间冲突时，事前餐饮承诺如何决定游客是选择“调整餐饮端（换顺路近店、改外带或放弃消费）”还是“调整观光端（压缩或重排游览路线以保留原店）”？</p>
+<p>为使上述三个决策问题在统一的实证框架内得到严谨检验，本文整合澳门历史城区公开步行游记（正文叙述、时间戳与内嵌现场照片）、餐饮门店名录与 OpenStreetMap 步行路网，构建“候选门店选择模型（二元组面板层）”与“决策调整方式模型（用餐事件层）”相衔接的双层计量设计。在第一层候选门店选择模型中，以“行程（或具体用餐路段）× 候选餐厅”为分析单位，因变量为游客是否选择到访该候选餐厅用餐（0/1 二元变量）；核心自变量为路网增量步行绕行时间（对比全天最小绕行时间与当餐路段即时绕行时间）；关键调节变量依次为当餐时间约束强度、门店快取与低候餐属性以及游客事前餐饮承诺；模型采用按行程（餐段）分组的条件固定效应二元 Logit 模型与行程—门店双向固定效应模型，控制游客个体与行程异质性、门店基准热度、餐饮业态类别及街巷路网接驳深度。在第二层用餐事件调整模型中，针对游记与补充样本中含明确过程叙述的用餐决策事件（考虑到公开游记存在选择性记录[15]，严格按明示过程证据界定样本边界），以游客面对时间或排队摩擦时的决策调整方式（换顺路近店或弃购、改外带或选免排队快取店、压缩或重排观光保原店）为多分类因变量，以时间约束、现场排队摩擦与事前餐饮承诺为核心自变量，结合同一起终点下“原定门店与改选门店”的反事实绕行差值完成行为机制检验。</p>
+<p>本文预期在旅游消费者时空决策领域作出三方面贡献。第一，立足步行游客的现场即时决策视角，证实当餐前后相邻景点间的即时步行绕行比全天轨迹最小偏离更能刻画游客选店面临的真实空间阻力，推进微观街区尺度的旅游餐饮空间选择建模。第二，将空间绕行距离、候餐与外带时间替代以及事前餐饮承诺纳入统一的游客约束选择实证框架，揭示“时间越紧越选近店”成立与失效的边界条件，阐明事前承诺如何改变游客在餐饮与观光之间的时间调整方向。第三，为目的地餐饮经营者与街区管理部门提供差异化施策依据：对依赖途中即兴客流的餐饮门店，降低候餐时间不确定性与提供外带快取通道能够有效缓解游客的时间顾虑；对巷内特色老店与公共管理部门，完善街角入口指引及核心景点至交通接驳点的步行耗时提示，有助于降低游客的寻路摩擦与误时风险。</p>
+<h2>参考文献</h2>
+<p>[1] Lew, A., &amp; McKercher, B. (2006). <a href="https://doi.org/10.1016/j.annals.2005.12.002">Modeling tourist movements: A local destination analysis</a>. Annals of Tourism Research, 33(2), 403–423.</p>
+<p>[2] Miller, H. J. (2017). <a href="https://doi.org/10.1002/9781118786352.wbieg0431">Time geography and space–time prism</a>. In The International Encyclopedia of Geography. Wiley.</p>
+<p>[3] Shen, K., Schmöcker, J.-D., Sun, W., &amp; Qureshi, A. G. (2023). <a href="https://doi.org/10.1007/s11116-022-10296-7">Calibration of sightseeing tour choices considering multiple decision criteria with diminishing reward</a>. Transportation, 50, 1897–1921.</p>
+<p>[4] Qi, C., De Vos, J., Tao, T., Shi, L., &amp; Guo, X. (2025). <a href="https://doi.org/10.1007/s11116-023-10418-9">Trip chaining patterns of tourists: A real-world case study</a>. Transportation, 52, 239–261.</p>
+<p>[5] Davis, D. R., Dingel, J. I., Monras, J., &amp; Morales, E. (2019). <a href="https://doi.org/10.1086/701680">How segregated is urban consumption?</a> Journal of Political Economy, 127(4), 1684–1738.</p>
+<p>[6] Oyama, Y. (2024). <a href="https://doi.org/10.1016/j.tra.2024.103998">Global path preference and local response: A reward decomposition approach for network path choice analysis in the presence of visually perceived attributes</a>. Transportation Research Part A: Policy and Practice, 181, 103998.</p>
+<p>[7] Liu, X. S., Shi, Y., Xue, N. I., &amp; Shen, H. (2022). <a href="https://doi.org/10.1016/j.tourman.2022.104505">The impact of time pressure on impulsive buying: The moderating role of consumption type</a>. Tourism Management, 91, 104505.</p>
+<p>[8] Wang, S. (2023). <a href="https://doi.org/10.3390/su15032662">A conceptualization of tourists’ food behavior from a habit perspective</a>. Sustainability, 15(3), 2662.</p>
+<p>[9] Lim, T. Y. L., &amp; Benjamin, A. M. (2025). <a href="https://doi.org/10.32890/jcia2025.4.2.8">Greedy heuristic algorithms for multi-objective tourist trip design problem on Penang Island</a>. Journal of Computational Innovation and Analytics, 4(2), 110–127.</p>
+<p>[10] Liu, X., Wang, D., &amp; Gretzel, U. (2022). <a href="https://doi.org/10.1016/j.tourman.2021.104424">On-site decision-making in smartphone-mediated contexts</a>. Tourism Management, 88, 104424.</p>
+<p>[11] De Vries, J., Roy, D., &amp; De Koster, R. (2018). <a href="https://doi.org/10.1016/j.jom.2018.05.001">Worth the wait? How restaurant waiting time influences customer behavior and revenue</a>. Journal of Operations Management, 63, 59–78.</p>
+<p>[12] Mak, A. H. N., Lumbers, M., Eves, A., &amp; Chang, R. C. Y. (2012). <a href="https://doi.org/10.1016/j.ijhm.2011.10.012">Factors influencing tourist food consumption</a>. International Journal of Hospitality Management, 31(3), 928–936.</p>
+<p>[13] Mai, K., Xu, Y., Chen, X., Li, H., &amp; Park, S. (2025). <a href="https://doi.org/10.1016/j.tourman.2025.105254">Coupling mobile positioning data and discrete choice model to decode travelers’ spatial choices within urban destinations</a>. Tourism Management, 111, 105254.</p>
+<p>[14] ICOMOS. (2005). <a href="https://whc.unesco.org/document/151775">Macao (China), No. 1110. The Historic Monuments of Macao</a>. Advisory body evaluation. UNESCO World Heritage Centre.</p>
+<p>[15] Zheng, Y., Wang, J., Zhang, Y., Mou, N., &amp; Liu, Y. (2026). <a href="https://doi.org/10.1038/s41597-026-06780-9">A dataset of tourist mobility networks across China derived from online travel blogs</a>. Scientific Data, 13, 443.</p>
+<h2>附录一　整篇论文结构、研究假设与变量—计量模型体系</h2>
+<p>以下部分展示整篇 <em>Tourism Management</em> 实证论文的完整架构，将三个研究问题逐一落实为可检验的研究假设、明确的因变量（DV）、自变量（IV）、调节变量（Moderators）、控制变量（Controls）与回归方程，确保全篇逻辑闭环。</p>
+<h3>一、整篇论文标准章节架构</h3>
+<p>全文按 <em>Tourism Management</em> 实证论文体例组织为六节：第一节为引言；第二节为文献综述与研究假设，围绕游客步行选店的空间绕行效应（H1）、时间约束与候餐外带替代效应（H2）、事前餐饮承诺调节与决策调整方向（H3）展开理论推导；第三节为研究设计、数据与变量测量，交代澳门历史城区步行路网构建、公开游记多模态编码流程以及双层样本的变量操作化定义；第四节为实证结果分析，依次报告候选门店选择基准回归与餐段测度对比（检验 H1）、时间约束与快取属性的交互调节回归（检验 H2）、事前餐饮承诺调节回归与用餐事件调整方式模型（检验 H3）；第五节为稳健性检验与内生性排查（涵盖 10/15/20 分钟候选集阈值敏感性、剔除超高频名店、剥离路线调整样本的反事实检验）；第六节为研究结论、理论贡献、管理启示与研究局限。</p>
+<h3>二、对应三个研究问题的六条研究假设</h3>
+<p>围绕 RQ1（步行绕行成本如何影响游客选店决策），提出：</p>
+<p><strong>假设 H1a（绕行距离衰减效应）</strong>：在同一步行游览行程（或用餐路段）的候选餐厅集合中，餐厅所需的增量步行绕行时间越长，游客选择到访该餐厅用餐的概率越低。</p>
+<p><strong>假设 H1b（当餐即时绕行优于全天静态邻近）</strong>：相较于“全天游线最小绕行时间”，锚定当餐前后相邻景点的“当餐路段即时绕行时间”对游客餐厅到访选择具有更强的负向解释力与模型拟合优度。</p>
+<p>围绕 RQ2（时间约束与快取/低候餐属性如何改变游客的绕行权衡），提出：</p>
+<p><strong>假设 H2a（时间约束对绕行规避的强化效应）</strong>：当游客面临后续活动的时间约束时，增量步行绕行时间对餐厅到访选择的负向抑制作用显著增强（即时间越紧，游客在一般情形下越倾向于规避绕行）。</p>
+<p><strong>假设 H2b（快取与外带属性的时间替代缓冲效应）</strong>：候选餐厅的快取与低候餐属性（支持外带即食或现场免排队）会显著弱化时间约束对步行绕行负效应的强化作用；在时间受限情境下，游客更倾向于通过改选快取/免排队门店或切换外带方式来替代单纯缩短步行距离。</p>
+<p>围绕 RQ3（事前餐饮承诺如何调节绕行敏感度并决定时间冲突下的调整方向），提出：</p>
+<p><strong>假设 H3a（事前餐饮承诺对绕行敏感度的削弱效应）</strong>：与游览途中临时择店相比，当游客具有明确的事前餐饮承诺（行前预约或锁定专程必吃店）时，增量步行绕行时间对餐厅选择的负向抑制作用显著减弱。</p>
+<p><strong>假设 H3b（事前餐饮承诺对冲突调整边际的分化效应）</strong>：在面临时间或现场排队冲突的用餐事件中，途中临时择店的游客显著更可能调整餐饮端（改选顺路近店或放弃消费），而具有事前餐饮承诺的游客显著更可能调整观光端（压缩前序参观时长或重排周边观光节点以保留原店）。</p>
+<h3>三、因变量、自变量、调节变量与控制变量操作化定义</h3>
+<p>本研究采用双层互补分析单位，将“游客选哪家店”与“面临时间或排队冲突时怎么调整”整合在同一篇实证论文中。下表先给出双层计量模型的全景对照，再逐项列出各变量的操作化定义与数据来源。</p>
+<table>
+<thead>
+<tr>
+<th>层次与递进模型</th>
+<th>分析单位</th>
+<th>因变量（DV）</th>
+<th>核心自变量（IV）与调节变量（M）</th>
+<th>控制变量与计量估计方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>第一层：候选门店选择模型</strong>（模型 1—3，检验 H1a、H1b、H2a、H2b、H3a）</td>
+<td><code>行程/餐段 e × 候选餐厅 j</code> 二元组（主面板 69,280 行；锚定餐段重算集 6,355 行及扩充样本）</td>
+<td><code>DiningChoice_{ej}</code>（0/1 二元选择：游客是否选择到访候选餐厅 $j$ 用餐）</td>
+<td><strong>IV1a</strong> <code>DetourMin_{ij}</code>（全天最小绕行分钟数）；<strong>IV1b</strong> <code>DetourLeg_{ej}</code>（当餐前后景点即时绕行分钟数）；<strong>M1</strong> <code>TimeConstraint_e</code>（当餐时间约束强度）；<strong>M2</strong> <code>QuickService_j</code>（快取/外带与低候餐属性）；<strong>M3</strong> <code>PreCommitment_e</code>（事前餐饮承诺）</td>
+<td>按行程/餐段分组的条件固定效应二元 Logit + 双向固定效应 LPM；控制餐段固定效应 $\alpha_e$、门店固定效应 $\gamma_j$ 或基准热度、业态与街巷接驳深度 <code>SnapDist_j</code></td>
+</tr>
+<tr>
+<td><strong>第二层：用餐冲突调整模型</strong>（模型 4，检验 H2b、H3b 行为机制）</td>
+<td><code>单次用餐决策事件 e</code>（来自 1,255 条行程回查与小红书续采中含明确决策过程记录的事件）</td>
+<td><code>AdjustmentMode_e</code>（多分类：<code>1</code> = 换顺路近店或弃购；<code>2</code> = 改外带或选免排队快取店；<code>3</code> = 压缩或重排观光保原店；<code>0</code> = 维持原态）</td>
+<td><strong>IV2</strong> <code>TimeConstraint_e</code>（客观硬时限 / 主观赶时间 / 宽裕）；<strong>IV3</strong> <code>QueueFriction_e</code>（现场排队候餐摩擦）；<strong>IV4</strong> <code>PreCommitment_e</code>（行前锁定餐饮 vs. 途中临时择店）</td>
+<td>多分类 Logit（辅以 Firth 惩罚 Logit 及原店—改选店同起终点反事实绕行配对检验）；控制正餐/小吃、同行群体结构、疲劳天气、平台与年份效应</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>变量角色</th>
+<th>变量名称与符号</th>
+<th>操作化定义与编码规则</th>
+<th>数据来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>第一层因变量（DV1）</strong></td>
+<td>餐厅到访选择 <code>DiningChoice_{ij}</code>（或 <code>DiningChoice_{ej}</code>）</td>
+<td>二元变量：若游客在该步行行程 $i$（或具体用餐路段 $e$）中实际到访并报告在候选餐厅 $j$ 用餐取 <code>1</code>，同一候选集内其余未到访/未报告餐厅取 <code>0</code>。</td>
+<td>建模表 <code>06</code>（<code>y_reported</code>）及餐段核定表</td>
+</tr>
+<tr>
+<td><strong>第二层因变量（DV2）</strong></td>
+<td>用餐冲突调整方式 <code>AdjustmentMode_e</code></td>
+<td>多分类名义变量（针对存在时间或现场等待摩擦的决策事件）：<code>1 = 空间妥协</code>（换更顺路近店或放弃本次消费）；<code>2 = 非步行时间替代</code>（改堂食为外带边走边吃，或改选虽不更近但免排队/快出餐门店）；<code>3 = 观光游线让步</code>（保留原店堂食，缩短前序参观或重排后续景点）；<code>0 = 维持原态未作调整</code>（参照组）。另设实际接受绕行分钟数 <code>AcceptedDetour_e</code> 作连续辅助因变量。</td>
+<td>原帖正文、时间戳与内嵌现场图片多模态编码</td>
+</tr>
+<tr>
+<td><strong>核心自变量（IV1a）</strong></td>
+<td>全天最小绕行时间 <code>DetourMin_{ij}</code></td>
+<td>连续变量（分钟）：保持全天观光停靠点顺序不变，将候选餐厅 $j$ 插入任意相邻景点 $(u,v)$ 间的最小增量步行时间，$\min_{(u,v)\in \mathcal{L}_i}[t(u,j)+t(j,v)-t(u,v)]$，步速按 $1.2\text{ m/s}$ 换算。</td>
+<td>建模表 <code>05/06</code>（<code>min_detour_min</code>）与 OSM 路网</td>
+</tr>
+<tr>
+<td><strong>核心自变量（IV1b）</strong></td>
+<td>当餐路段即时绕行时间 <code>DetourLeg_{ej}</code></td>
+<td>连续变量（分钟）：固定该顿饭实际发生前后的相邻景点 $(A,B)$，经候选餐厅 $j$ 相比 $A \to B$ 直达增加的步行时间，$t(A,j)+t(j,B)-t(A,B)$；同餐段所有候选店共享同一对 $(A,B)$。</td>
+<td>表 <code>11</code> 相邻路段、OSM 路网与 <code>meal_leg_check.py</code></td>
+</tr>
+<tr>
+<td><strong>核心自变量 / 调节变量（IV2 / M1）</strong></td>
+<td>时间约束强度 <code>TimeConstraint_e</code></td>
+<td>主编码为二元/分类变量：<code>1 = 明确存在后续时间约束</code>（进一步区分客观硬时限［赶船班、口岸通关、集合时刻、景点闭馆］与主观自述赶时间），<code>0 = 时间宽裕或无时限压力</code>。全行程层辅以观光节奏密度 <code>ItineraryPace_i</code>（观光停靠点数 / 可识别游览小时数）作连续交互稳健性指标。</td>
+<td>游记正文时限编码与行程时间戳核对</td>
+</tr>
+<tr>
+<td><strong>核心自变量 / 调节变量（IV2 / M2）</strong></td>
+<td>快取与低候餐属性 <code>QuickService_{ej}</code></td>
+<td>门店层属性 <code>TakeoutFormat_j</code>（<code>1 = 烘焙蛋挞、小吃、饮品快餐等支持即买即走/外带业态</code>，<code>0 = 需落座点餐的正餐堂食业态</code>）；事件层补充现场队列变量 <code>QueueFriction_e</code>（<code>1 = 文本或决策前现场照片证实排长队/等位久</code>，<code>0 = 现场无排队/即刻取餐</code>）。</td>
+<td>餐饮主清单 <code>04</code> 业态分类 + 原帖图文队列核查</td>
+</tr>
+<tr>
+<td><strong>核心自变量 / 调节变量（IV3 / M3）</strong></td>
+<td>事前餐饮承诺 <code>PreCommitment_e</code></td>
+<td>二元核心调节变量：<code>1 = 餐饮先定/高事前承诺</code>（行前已预约、正文明确点名出发前锁定必吃或专程前往），<code>0 = 游线先定/途中临时择店</code>（沿途随机寻觅、路过顺便购买）。跟团指定团餐或规划顺序不明者单列标记并在主交互回归中剥离检验。</td>
+<td>游记正文规划顺序编码（禁由餐后好评倒推）</td>
+</tr>
+<tr>
+<td><strong>控制变量与固定效应（Controls &amp; FE）</strong></td>
+<td>行程/餐段固定效应 $\alpha_i$、门店固定效应 $\gamma_j$ 及协变量集</td>
+<td>① <strong>行程/餐段固定效应 $\alpha_i$</strong>：自动吸收游客个体人口学特征、出行预算、总体体力、天气与平台发帖长度等一切不随候选店变化的行程混杂项；② <strong>门店固定效应 $\gamma_j$ 或门店控制集 $Z_j$</strong>：控制门店固有知名度/基准热度（全库被提及频次分组）、街巷接驳深度 <code>SnapDist_j</code>（门店坐标至主路网投影距离，米）及距议事亭—大三巴主轴距离；③ <strong>事件层控制变量 $W_e$</strong>：餐饮餐次（正餐 vs. 小吃加餐）、同行群体类型（独自、伴侣朋友、亲子长辈、团队自由活动）、体力疲劳/天气冲击提及、平台与年份固定效应。</td>
+<td>建模表 <code>01/04/06</code> 及原帖编码表</td>
+</tr>
+</tbody>
+</table>
+<h3>四、递进计量模型设定</h3>
+<p><strong>模型 1（检验 H1a 与 H1b：候选门店选择的空间绕行基准与测度对比）</strong></p>
+<p>在“行程（或锚定餐段）× 候选餐厅”面板上，采用按行程（餐段）分组的条件固定效应二元 Logit 模型（允许同一行程存在多个到访餐饮正例，条件化每程实际报告门店数），并在相同样本上对比全天最小绕行与当餐即时绕行两套设定：</p>
+<p>$$\text{logit}\,\Pr(\text{DiningChoice}<em>{ej} = 1 \mid \alpha_e) = \alpha_e + \beta_1 \text{DetourMin}</em>{ij} + \boldsymbol{\delta}' \mathbf{Z}_j$$</p>
+<p>$$\text{logit}\,\Pr(\text{DiningChoice}<em>{ej} = 1 \mid \alpha_e) = \alpha_e + \beta_1^{*} \text{DetourLeg}</em>{ej} + \boldsymbol{\delta}' \mathbf{Z}_j$$</p>
+<p>同时估计包含行程与门店双向固定效应（$\alpha_e + \gamma_j$）的线性概率模型（LPM），标准误在行程与门店两个维度双向聚类。若 $\beta_1 &lt; 0$、$\beta_1^{*} &lt; 0$ 且锚定餐段模型在对数似然值、AIC/BIC 及组内预测排序上显著优于全天最小绕行模型，则支持 H1a 与 H1b。</p>
+<p><strong>模型 2（检验 H2a 与 H2b：时间约束与快取/外带属性的交互调节效应）</strong></p>
+<p>由于时间约束 <code>TimeConstraint_e</code> 在同一次选店决策内部不随候选餐厅变化，其主效应被餐段固定效应 $\alpha_e$ 吸收，但其与绕行时间的交叉项可被精确识别：</p>
+<p>$$\text{logit}\,\Pr(\text{DiningChoice}<em>{ej} = 1 \mid \alpha_e) = \alpha_e + \beta_1 \text{DetourLeg}</em>{ej} + \beta_2 (\text{DetourLeg}<em>{ej} \times \text{TimeConstraint}_e) + \beta_3 (\text{DetourLeg}</em>{ej} \times \text{QuickService}<em>j) + \beta_4 (\text{DetourLeg}</em>{ej} \times \text{TimeConstraint}_e \times \text{QuickService}_j) + \boldsymbol{\delta}' \mathbf{Z}_j$$</p>
+<p>预期 $\beta_2 &lt; 0$（时间约束显著放大游客对绕行距离的规避，支持 H2a），且三重交互系数 $\beta_4 &gt; 0$（当候选门店支持快取外带或免排队时，时间约束引发的绕行惩罚被显著削弱，支持 H2b）。</p>
+<p><strong>模型 3（检验 H3a：事前餐饮承诺对绕行敏感度的调节效应）</strong></p>
+<p>$$\text{logit}\,\Pr(\text{DiningChoice}<em>{ej} = 1 \mid \alpha_e) = \alpha_e + \theta_1 \text{DetourLeg}</em>{ej} + \theta_2 (\text{DetourLeg}_{ej} \times \text{PreCommitment}_e) + \boldsymbol{\delta}' \mathbf{Z}_j$$</p>
+<p>预期 $\theta_2 &gt; 0$，即事前锁定心仪餐厅的游客对步行绕行距离的负向敏感度显著低于途中临时觅食的游客（支持 H3a）。在稳健性检验中，进一步剥离“明确记载为迁就餐厅而调整后续景点”的事件，评估路线内生调整对 $\theta_1$ 估计值的影响。</p>
+<p><strong>模型 4（检验 H2b 与 H3b：用餐事件层的决策调整方式多分类 Logit 模型）</strong></p>
+<p>在具备明确过程叙述的用餐决策事件样本上，采用多分类 Logit（Multinomial Logit）检验游客在冲突下的调整方向 $k \in {1\text{ 空间妥协换近店/弃购},\; 2\text{ 改外带/选免排队快取},\; 3\text{ 压缩或重排观光保原店}}$：</p>
+<p>$$\ln\frac{\Pr(\text{AdjustmentMode}<em>e = k)}{\Pr(\text{AdjustmentMode}_e = 1)} = \mu</em>{0k} + \mu_{1k} \text{TimeConstraint}<em>e + \mu</em>{2k} \text{QueueFriction}<em>e + \mu</em>{3k} \text{PreCommitment}_e + \boldsymbol{\eta}_k' \mathbf{W}_e$$</p>
+<p>以 $k=1$（空间妥协：换顺路近店或弃购）为基准类别，预期现场排队摩擦与外带可行性显著提高游客选择 $k=2$（非步行时间替代）的相对概率（印证 H2b），而事前餐饮承诺 <code>PreCommitment_e</code> 显著提高游客选择 $k=3$（压缩或重排观光游线以保留原店）相对于换店/弃购的概率（支持 H3b）。若个别调整类别的子样本量偏小，采用 Firth 惩罚似然 Logit 或合并为“调整餐饮端（$Y=0$）vs. 调整观光/就餐方式以保原店（$Y=1$）”的二元 Logit 进行稳健性估计，并辅以同起终点下“原定门店与改选门店”的路网步行差值配对检验。</p>
+<h2>附录二　现有数据资产与变量构建进度</h2>
+<h3>一、主面板与餐段重算数据基础（直接支撑模型 1—3 的空间与门店变量）</h3>
+<p>第一，主建模表 <code>06_建模二元组_15分钟.csv</code> 已完成 394 条完整路线行程与 388 家合格候选门店的匹配，共 69,280 个二元组（其中 <code>DiningChoice = 1</code> 共 463 例，<code>0</code> 共 68,817 例），已通过行程分组条件固定效应二元 Logit 的可运行性核验；敏感性表 <code>07</code>（10 分钟，54,019 行）、<code>08</code>（20 分钟，83,433 行）与共同行程表 <code>09</code>（374 条共同行程，77,642 行）可直接支撑候选集阈值稳健性回归。门店清单 <code>04</code> 已具备餐饮业态类别、精确坐标与路网接驳距离 <code>restaurant_snap_m</code>，可直接构建门店控制变量与快取业态指标 <code>TakeoutFormat_j</code>。</p>
+<p>第二，针对 H1b 的当餐即时绕行变量 <code>DetourLeg_{ej}</code>，已在关系文字能严格定位唯一相邻景点的 41 条记录（对应 15 分钟主候选集 6,355 个二元组）上完成全部候选门店的同起终点路网重算。初步诊断显示，从 <code>DetourMin</code> 切换为 <code>DetourLeg</code> 后，41 家次已到访门店中有 15 条绕行时间差值超过 1 分钟，且在锁定原候选集后出现显著的组内相对顺路排序变化（23 条相对更顺路、12 条持平、6 条相对更绕，如 MAC-I067 祥记午餐与 MAC-I775 玛嘉烈蛋挞的双向位次迁移），证实两个自变量存在实质性的识别差异。</p>
+<h3>二、游记图文与补充样本编码基础（直接支撑调节变量与模型 4）</h3>
+<p>第一，合并行程总库拥有 1,255 条步行行程（其中 830 条已精确接回本地正文缓存，主样本 394 条均保留原帖链接，含内嵌现场照片与图注），结合已开发的逐图证据核查工具（<code>post-photo-evidence</code>），可按统一编码规程提取 <code>TimeConstraint_e</code>、<code>QueueFriction_e</code>、<code>PreCommitment_e</code> 与 <code>AdjustmentMode_e</code> 四个决策过程变量。已核个案证实各核心变量在公开游记中具有清晰的观测锚点：如 MAC-I131 记录返程船期硬时限下因现场无排队而保留购买（<code>TimeConstraint = 1</code>、<code>QueueFriction = 0</code>），MAC-I528 记录因现场长队而放弃购买（<code>QueueFriction = 1</code>、<code>AdjustmentMode = 1</code>），MAC-I376 记录为赴 13:30 餐厅预约而主动中断观光（<code>PreCommitment = 1</code>、<code>AdjustmentMode = 3</code>）。</p>
+<p>第二，为扩充具备明确时间冲突、排队改选与事前承诺叙述的事件样本量（支撑模型 2—4 的统计检验功效），小红书目的性补充检索已累计获取 360 篇去重可见正文（32 篇初核命中五类决策线索，尚余候选队列待续采至 1,000 篇目标）。在正式回归中，主样本与目的性补充样本将分别报告并加入平台固定效应，对无法核实事前时限或规划顺序的记录一律编码为“未知”并在交互检验中执行样本选择敏感性分析，严格杜绝以事后好评或付款后照片倒推决策前状态。</p></main></html>

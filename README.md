@@ -1,8 +1,12 @@
 # 时间约束下游客的用餐绕行决策研究——基于澳门历史城区公开游记与步行路网的分析
 
-**论文写作（对标 *Tourism Management* · 游客决策与实证模型完整版）**　[引言、假设与变量模型设计](research/引言初稿与研究设计.md)　[下载可编辑 Word 稿](research/引言初稿与研究设计.docx)　[十五条引文逐项核对](literature/引言论据对照.md)　[一键在 Overleaf 打开 LaTeX 项目](打开Overleaf项目.html)　[Overleaf 完整 .zip](overleaf/overleaf_tourism_management.zip)
+**论文写作（对标 *Tourism Management* · 游客决策与实证模型完整版）**　[引言、假设与变量模型设计](research/引言初稿与研究设计.md)　[离线阅读页](引言与实证设计.html)　[下载可编辑 Word 稿](research/引言初稿与研究设计.docx)　[十五条引文逐项核对](literature/引言论据对照.md)
 
-本次修订彻底回归游客现场用餐决策视角，围绕“选哪家店（RQ1）—赶时间时少走路还是少排队/改外带（RQ2）—事前餐饮承诺如何改变绕行容忍度与冲突调整方向（RQ3）”构建 6 条研究假设、双层因变量与核心自变量/调节/控制变量表及 4 个递进计量模型。
+**Overleaf 在线编译入口**　[一键在 Overleaf 打开完整论文架构项目 ↗](https://www.overleaf.com/docs?engine=xelatex&snip_uri=https%3A%2F%2Fraw.githubusercontent.com%2Fyqdiao%2Fmacau-tourist-dining-detours%2Fmain%2Foverleaf%2Foverleaf_tourism_management.zip)　[一键打开纯净引言版 ↗](https://www.overleaf.com/docs?engine=xelatex&snip_uri=https%3A%2F%2Fraw.githubusercontent.com%2Fyqdiao%2Fmacau-tourist-dining-detours%2Fmain%2Foverleaf%2Foverleaf_intro_only.zip)　[本地离线启动台](打开Overleaf项目.html)　[下载完整 LaTeX .zip](overleaf/overleaf_tourism_management.zip)
+
+*模型生成标注：本轮引言重构、六条研究假设（H1a–H3b）、双层因变量—自变量计量设计及 Overleaf 模板由 **Gemini 4 Carbon (Medium)**（Google Antigravity）于 2026-12-15 生成并校验同步；仓库内早先版本的汇报与机制稿保留原编排供对照。*
+
+本次修订彻底回归**步行游客现场用餐绕行决策**视角，围绕“选哪家店（RQ1）—赶时间时少走路还是少排队/改外带（RQ2）—事前餐饮承诺如何改变绕行容忍度与冲突调整方向（RQ3）”构建 6 条研究假设、双层因变量（`DiningChoice` 与 `AdjustmentMode`）与核心自变量/调节/控制变量表及 4 个递进计量模型。
 
 > 步行游客选店依据的是当餐前后景点的即时绕行，还是全天路线最近处的距离？时间受限时，快取与外带属性如何缓冲游客对绕行的规避？行前锁定餐厅与途中临时觅食的游客，为何一个改游线、一个换餐厅？
 

@@ -147,6 +147,16 @@ while i < len(raw_lines):
         pf.space_after = Pt(9)
         pf.keep_together = True
         append_formatted_text(p, ln)
+    elif ln.startswith('> '):
+        p = doc.add_paragraph(style='Normal')
+        pf = p.paragraph_format
+        pf.left_indent = Pt(14)
+        pf.right_indent = Pt(14)
+        pf.space_before = Pt(4)
+        pf.space_after = Pt(8)
+        append_formatted_text(p, ln[2:].strip())
+        for run in p.runs:
+            run.font.size = Pt(10.5)
     elif ln.startswith('$$') and ln.endswith('$$'):
         p = doc.add_paragraph(style='Normal')
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER

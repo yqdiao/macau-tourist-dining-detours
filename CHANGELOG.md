@@ -56,6 +56,6 @@
 
 新增中文引言、可编辑文档和 10 条引文对照。将 RQ1 落在顺路程度的空间比较，RQ2 落在时间取舍，并纳入规划顺序。保留先前汇报与机制稿作为历史版本。补充 Wang（2023）与 De Vries 等（2018），不改原文献库编号。
 
-## 2026-12-15　回归游客决策主线与双层因变量—自变量计量体系
+## 2026-12-15　回归游客决策主线与双层因变量—自变量计量体系［Gemini 4 Carbon (Medium)］
 
-针对前稿偏离游客决策视角及实证变量不清晰的问题，将全篇研究问题、6 条研究假设（H1a–H3b）彻底统一于步行游客现场选店与时间冲突调整视角；明确界定第一层候选门店选择模型因变量 `DiningChoice`、第二层事件冲突调整模型因变量 `AdjustmentMode` 以及核心自变量（`DetourMin`、`DetourLeg`）、调节变量（`TimeConstraint`、`QuickService`、`PreCommitment`）、控制变量与 4 个递进回归方程；补入 Oyama（2024，L16）与 Liu, Shi 等（2022，L12）形成 15 条已核引文对照，同步更新 Word 稿与 Overleaf 项目。
+**生成模型**：Gemini 4 Carbon (Medium)（Google Antigravity）。针对前稿偏离游客决策视角及实证变量不清晰的问题，将全篇研究问题、6 条研究假设（H1a–H3b）彻底统一于步行游客现场选店与时间冲突调整视角；补充双层互补计量模型全景对照表，明确界定第一层候选门店选择模型因变量 `DiningChoice`、第二层事件冲突调整模型因变量 `AdjustmentMode` 以及核心自变量（`DetourMin`、`DetourLeg`）、调节变量（`TimeConstraint`、`QuickService`、`PreCommitment`）、控制变量与 4 个递进回归方程；补入 Oyama（2024，L16）与 Liu, Shi 等（2022，L12）形成 15 条已核引文对照，同步更新 Word 稿、离线阅读页与 Overleaf 一键启动项目。

@@ -64,9 +64,9 @@ code{{background:#eef3f1;padding:2px 6px;border-radius:4px;font-size:.9em;word-b
 </head>
 <body>
 <main>
-  <small>Tourism Management (Elsevier elsarticle · XeLaTeX · Author–Year)</small>
+  <small>Tourism Management (Elsevier elsarticle · XeLaTeX · Author–Year) ｜ 生成模型：Gemini 4 Carbon (Medium)</small>
   <h1>时间约束下游客的用餐绕行决策研究 · Overleaf 启动台</h1>
-  <p>本项目已内置 <code>main.tex</code>、15 条已核验文献 <code>references.bib</code> 及自动指定 XeLaTeX 编译器的 <code>latexmkrc</code>。即使 GitHub 仓库处于私有（Private）状态，下方按钮亦可通过 Overleaf 官方表单接口一键创建完整多文件项目。</p>
+  <p>本版本由 <strong>Gemini 4 Carbon (Medium)</strong>（Google Antigravity）于 2026-12-15 生成同步，已内置 <code>main.tex</code>、15 条已核验文献 <code>references.bib</code> 及自动指定 XeLaTeX 编译器的 <code>latexmkrc</code>。下方按钮可通过 Overleaf 官方接口一键创建完整多文件项目。</p>
 
   <div class="card">
     <h2>方案一：完整论文架构稿（引言正文 + 15 条参考文献 + 全文六节结构 + H1–H3 假设 + 变量表与四个计量模型）</h2>
