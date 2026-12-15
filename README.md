@@ -19,7 +19,7 @@
 | 在本机筛选文献、跳转本地 PDF 页 | [离线检索页](literature/文献检索.html)，在本地用浏览器打开 |
 | 核查本地原件与逐页关键词 | [文件对应](literature/原件清单.csv) · [867 页主题索引](literature/逐页主题索引.csv) |
 | 按原帖核对图片并检查缺失 | [逐图证据链与试跑结果](research/游记逐图核查.md) · [Skill](skills/post-photo-evidence/SKILL.md) |
-| 核对小红书检索进度与五类验收规则 | [首批复核](research/小红书补充样本.md) |
+| 核对小红书检索进度与五类验收规则 | [累计进度](research/小红书补充样本.md) |
 | 继续研究或修订 | [任务与研究提示词](prompts/研究任务.md) · [版本记录](CHANGELOG.md) |
 
 建议先读 Miller 的时空限制 [E17]、Lew 与 McKercher 的时间权衡 [L31]、Davis 等的绕行成本 [L28]、Liu 等的临时选店与取消 [L32]、Lim 与 Benjamin 的时间窗 [E20]，再读游记记录偏差 [E15]。资料编号可在文献索引内搜索。

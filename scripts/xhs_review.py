@@ -89,7 +89,7 @@ output('04_检索去重台账.csv',summaries)
 head="""<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer"><title>澳门 · 小红书笔记复核</title>
 <style>body{max-width:980px;margin:auto;padding:3vw;background:#f7f6ef;color:#1c3837;font:16px/1.7 system-ui}h1{font:700 32px serif}nav{display:flex;flex-wrap:wrap;gap:14px}a{color:#00635d}input,select{font:inherit;padding:7px}section{padding:14px 20px;border-radius:10px;background:white;margin:14px 0}p,h3{margin:.35em 0}small{color:#566660}b{color:#89471e}details{white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer;color:#075b57}article{border-left:3px solid #88b9a9;padding-left:12px;margin:10px 0}</style>
-<h1>澳门游记 · 小红书首批复核</h1>"""
+<h1>澳门游记 · 小红书累计复核</h1>"""
 head+=f'<p>目标 1,000 篇　初核 {len(eligible)} 篇　还差 {stats["目标缺口"]} 篇</p><p>已存可见正文 {len(detail)} 篇，另有 {stats["仅检索线索"]} 条只取得检索线索，部分缺标题，未计入。台账仅在本机。平台显示的相册分母不代表已看图。时间节点不自动等于用餐期限。原帖定位不包含会话参数，可能需按题名在站内重查。</p>'
 head+='<nav>'+''.join(f'<a href="{f}">{f[3:-4]}</a>' for f in ['01_五类初核.csv','02_事件依据.csv','03_正文台账.csv','04_检索去重台账.csv'])+'</nav>'
 head+='<p><select id="stage"><option>五类初核通过</option><option>有事件记录，未计入</option><option>已读正文，待进一步核验</option><option value="">全部有正文</option></select> <input id="query" placeholder="查店名、证据、标题或编号"> <span id="result"></span></p>'
