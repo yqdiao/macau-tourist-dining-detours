@@ -25,3 +25,4 @@
 - 研究稿更新后校验引用，更新变更记录与研究提示词，检查待提交范围，再同步 main 并对照 GitHub 提交号。此流程适用于在仓库内进行的研究修订，无后台同步进程。
 
 - 运行 `python3 scripts/evidence_audit.py` 可用相邻的原项目数据目录复核时间和路段线索。运行 `python3 scripts/offline.py` 可重新生成离线入口，需安装 Python Markdown。下载版提供了生成结果。
+- 在原项目旁运行 `python3 scripts/post_index.py`，生成本机 `.local/原帖索引.html`。可检索 394 条行程及其 463 条餐饮记录。打开原帖图片需要联网。完整链接表仅保留在本机，研究稿附 4 篇公开游记的图文核读示例。
