@@ -56,6 +56,6 @@
 
 新增中文引言、可编辑文档和 10 条引文对照。将 RQ1 落在顺路程度的空间比较，RQ2 落在时间取舍，并纳入规划顺序。保留先前汇报与机制稿作为历史版本。补充 Wang（2023）与 De Vries 等（2018），不改原文献库编号。
 
-## 2026-12-15　Tourism Management 三问递进引言重构与 Overleaf 项目
+## 2026-12-15　回归游客决策主线与双层因变量—自变量计量体系
 
-对标 *Tourism Management* 重构引言、理论命题与实证识别设计，将研究问题深化为三层递进结构：RQ1 轨迹聚合偏误与真实餐段排序反转、RQ2 多维时间成本替代与外带时空重叠、RQ3 规划锚点层级与“空间顺路”观测等价性。将已核引文扩展至 13 条（补入 L21 Qi 等 2025、E20 Lim 与 Benjamin 2025、E15 Zheng 等 2026），同步更新 Word 稿，并新增 Elsevier `elsarticle`（作者—年份制、`XeLaTeX`）Overleaf 源码包与一键打开启动页。
+针对前稿偏离游客决策视角及实证变量不清晰的问题，将全篇研究问题、6 条研究假设（H1a–H3b）彻底统一于步行游客现场选店与时间冲突调整视角；明确界定第一层候选门店选择模型因变量 `DiningChoice`、第二层事件冲突调整模型因变量 `AdjustmentMode` 以及核心自变量（`DetourMin`、`DetourLeg`）、调节变量（`TimeConstraint`、`QuickService`、`PreCommitment`）、控制变量与 4 个递进回归方程；补入 Oyama（2024，L16）与 Liu, Shi 等（2022，L12）形成 15 条已核引文对照，同步更新 Word 稿与 Overleaf 项目。

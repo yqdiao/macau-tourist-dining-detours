@@ -1,10 +1,10 @@
 # 时间约束下游客的用餐绕行决策研究——基于澳门历史城区公开游记与步行路网的分析
 
-**论文写作（对标 *Tourism Management*）**　[三问递进引言与实证设计](research/引言初稿与研究设计.md)　[下载可编辑 Word 稿](research/引言初稿与研究设计.docx)　[十三条引文逐项核对](literature/引言论据对照.md)　[一键在 Overleaf 打开 LaTeX 项目](打开Overleaf项目.html)　[Overleaf 完整 .zip](overleaf/overleaf_tourism_management.zip)
+**论文写作（对标 *Tourism Management* · 游客决策与实证模型完整版）**　[引言、假设与变量模型设计](research/引言初稿与研究设计.md)　[下载可编辑 Word 稿](research/引言初稿与研究设计.docx)　[十五条引文逐项核对](literature/引言论据对照.md)　[一键在 Overleaf 打开 LaTeX 项目](打开Overleaf项目.html)　[Overleaf 完整 .zip](overleaf/overleaf_tourism_management.zip)
 
-本次引言升级为三问递进架构，依次检验轨迹聚合偏误（RQ1）、多维时间成本替代（RQ2）以及规划锚点层级下的顺路内生性（RQ3）。此前的汇报和机制稿保留原来的编排。
+本次修订彻底回归游客现场用餐决策视角，围绕“选哪家店（RQ1）—赶时间时少走路还是少排队/改外带（RQ2）—事前餐饮承诺如何改变绕行容忍度与冲突调整方向（RQ3）”构建 6 条研究假设、双层因变量与核心自变量/调节/控制变量表及 4 个递进计量模型。
 
-> 全天轨迹最小偏离会怎样扭曲单次用餐的顺路排序？面对后续活动时限，游客何时在步行绕行与排队、外带耗时之间替代？先定游线与先定餐厅为何在事后路网上留下相似的“低绕行”表象？
+> 步行游客选店依据的是当餐前后景点的即时绕行，还是全天路线最近处的距离？时间受限时，快取与外带属性如何缓冲游客对绕行的规避？行前锁定餐厅与途中临时觅食的游客，为何一个改游线、一个换餐厅？
 
 [高清脑图](research/用餐绕行研究脑图.png) · [单页 PDF](research/用餐绕行研究脑图.pdf) · [可编辑 Draw.io 源文件](research/用餐绕行研究脑图.drawio) · [矢量图](research/用餐绕行研究脑图.svg)
 

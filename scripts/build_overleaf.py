@@ -66,11 +66,11 @@ code{{background:#eef3f1;padding:2px 6px;border-radius:4px;font-size:.9em;word-b
 <main>
   <small>Tourism Management (Elsevier elsarticle · XeLaTeX · Author–Year)</small>
   <h1>时间约束下游客的用餐绕行决策研究 · Overleaf 启动台</h1>
-  <p>本项目已内置 <code>main.tex</code>、13 条已核验文献 <code>references.bib</code> 及自动指定 XeLaTeX 编译器的 <code>latexmkrc</code>。即使 GitHub 仓库处于私有（Private）状态，下方按钮亦可通过 Overleaf 官方表单接口一键创建完整多文件项目。</p>
+  <p>本项目已内置 <code>main.tex</code>、15 条已核验文献 <code>references.bib</code> 及自动指定 XeLaTeX 编译器的 <code>latexmkrc</code>。即使 GitHub 仓库处于私有（Private）状态，下方按钮亦可通过 Overleaf 官方表单接口一键创建完整多文件项目。</p>
 
   <div class="card">
-    <h2>方案一：完整研究稿（引言正文 + 参考文献 + 附录一三问命题与设计 + 附录二证据核算表）</h2>
-    <p>适合与导师或合作者讨论三问递进框架、数理命题（P1、P2）及 41 条锚定餐段复算表。</p>
+    <h2>方案一：完整论文架构稿（引言正文 + 15 条参考文献 + 全文六节结构 + H1–H3 假设 + 变量表与四个计量模型）</h2>
+    <p>适合与导师或合作者审阅整篇实证论文的游客决策主线、因变量/自变量/调节/控制变量体系及递进回归方程。</p>
     <div class="actions">
       <form action="https://www.overleaf.com/docs" method="post" target="_blank">
         <input type="hidden" name="snip_uri" value="{full_data_uri}">
@@ -83,7 +83,7 @@ code{{background:#eef3f1;padding:2px 6px;border-radius:4px;font-size:.9em;word-b
   </div>
 
   <div class="card">
-    <h2>方案二：期刊纯净正文版（仅标题摘要 + 引言正文 + 13 条作者年份制参考文献）</h2>
+    <h2>方案二：期刊纯净正文版（仅标题摘要 + 引言正文 + 15 条作者年份制参考文献）</h2>
     <p>剥离内部讨论附录，严格保留对标 <em>Tourism Management</em> 的正文引言结构与 <code>elsarticle-harv</code> 引文格式。</p>
     <div class="actions">
       <form action="https://www.overleaf.com/docs" method="post" target="_blank">
