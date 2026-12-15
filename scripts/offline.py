@@ -12,7 +12,7 @@ a{color:#09675e;text-underline-offset:.25em}h1{font:700 clamp(24px,4vw,35px)/1.4
 for title, filename in [('一小时研究讨论','一小时研究讨论.html'),('实证诊断附录','实证诊断附录.html'),
                         ('游客决策三问与实证核查','游客决策三问与实证核查.html'),
                         ('引言初稿与研究设计','引言与实证设计.html'),('游客决策与引言复核','旧版引言复核.html'),('游记逐图核查','游记逐图核查.html'),('研究主线与机制设计','研究导航.html'),
-                        ('研究逻辑总览','研究逻辑总览.html'),('小红书补充样本','小红书补充样本.html')]:
+                        ('研究逻辑总览','研究逻辑总览.html'),('小红书补充样本','小红书补充样本.html'),('微博补充样本','微博补充样本.html')]:
     content=(root/'research'/(title+'.md')).read_text()
     body=markdown.markdown(content,extensions=['tables'])
     for old,new in [('../literature/README.md','literature/文献检索.html'),('../scripts/','scripts/'),

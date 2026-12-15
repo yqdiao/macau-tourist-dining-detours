@@ -1,0 +1,111 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>游客用餐绕行决策 · 微博补充样本</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#faf9f5;color:#202b2a;font:17px/1.85 system-ui,-apple-system,sans-serif}
+main,nav{max-width:990px;margin:auto;padding:0 5%}main{padding-bottom:5em}nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;padding-top:20px}
+a{color:#09675e;text-underline-offset:.25em}h1{font:700 clamp(24px,4vw,35px)/1.45 serif;margin:1.15em 0 .4em;letter-spacing:.02em}h2{margin-top:2.3em;padding-top:.7em;border-top:2px solid #185b53;color:#184e49;font-size:1.42em}h3{font-size:1.18em;margin:1.7em 0 .6em}p{margin:1em 0}blockquote{background:#e6f0ec;margin:1em 0;padding:.3em 1.4em;border-left:4px solid #09675e;font-weight:bold}table{width:100%;border-collapse:collapse;line-height:1.6;font-size:15px}td,th{text-align:left;vertical-align:top;padding:.7em;border-bottom:1px solid #bfcbc7}th{background:#e7eeec;color:#08483e}tr:nth-child(2n){background:#fff}td:first-child{min-width:115px}li{margin-bottom:8px}code{font-size:.9em}
+@media(max-width:670px){table{display:block;overflow:auto}td{min-width:174px}body{font-size:16px}}@media print{body{font-size:11pt;background:white}nav{display:none}table{font-size:10pt}tr,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}}
+</style><nav><a href="研究逻辑总览.html">研究逻辑总览</a><a href="研究导航.html">研究主线与机制</a><a href="引言与实证设计.html">最新引言与变量设计</a><a href="打开Overleaf项目.html">Overleaf 启动台</a><a href="literature/文献检索.html">检索 58 条文献</a><a href="literature/证据索引.csv">证据表</a><a href="prompts/研究任务.md">研究提示词</a><a href="https://github.com/yqdiao/macau-tourist-dining-detours">GitHub 仓库</a></nav><main><h1>微博补充样本与初核记录</h1>
+<blockquote>
+<p><strong>版本与生成模型标注</strong>：本汇总与配套本机核查脚本（<code>scripts/weibo_intake.py</code>、<code>scripts/weibo_review.py</code>）由 <strong>Gemini 4 Carbon (Medium)</strong>（Google Antigravity）于 2026-12-15 整理生成。原帖正文、链接及明细仅脱敏保存在本机 <code>.local/微博/</code>，不上传公开仓库。</p>
+</blockquote>
+<h2>2026 年 12 月 15 日首批定向试采快照</h2>
+<p>在用户本人扫码授权的可见浏览器会话内，使用微博搜索“原创”筛选（<code>scope=ori&amp;suball=1</code>），围绕四组冲突与步行检索词各低频查看前 2 页公开结果（共检查 8 个结果页、65 张卡片，其中第四组检索词在平台端仅存 2 页结果，全程未触发验证码或频率限制，现已停止自动检索）。剔除酒店营销、演艺资讯与非亲历澳门内容后，提取并展开 27 篇原创亲历微博正文。</p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">首批数值</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>检索结果页 / 检查卡片数</td>
+<td style="text-align: right;">8 页 / 65 条</td>
+<td>四组定向冲突与步行词，仅限原创帖</td>
+</tr>
+<tr>
+<td>脱敏入库去重微博数</td>
+<td style="text-align: right;">27</td>
+<td>按 <code>mid</code> 与规范链接去重</td>
+</tr>
+<tr>
+<td>不同正文 SHA-256 指纹</td>
+<td style="text-align: right;">27</td>
+<td>与原 9,168 行主台账及 489 篇小红书可见正文（488 种指纹）均无重复</td>
+</tr>
+<tr>
+<td>含配图微博数</td>
+<td style="text-align: right;">23</td>
+<td>仅记录公开卡片配图张数，尚未逐图判读门牌</td>
+</tr>
+<tr>
+<td>重点事件登记篇数 / 条数</td>
+<td style="text-align: right;">10 篇 / 10 条</td>
+<td>含 7 篇五类初核通过与 3 篇边界对照记录</td>
+</tr>
+<tr>
+<td>五类至少一类初核通过</td>
+<td style="text-align: right;">7</td>
+<td>合格率 25.9%（占全部 65 张检查卡片的 10.8%）</td>
+</tr>
+</tbody>
+</table>
+<h2>五类验收分布与双层模型对应</h2>
+<p>沿用与<a href="小红书补充样本.html">小红书补充样本</a>一致的五类初核口径，要求涉及澳门半岛历史城区及相邻街区的真实游览体验；跨区（路氹/威尼斯人/官也街）、支付限制及未具名餐饮严格分开标注。</p>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>判据</th>
+<th style="text-align: right;">初核篇数</th>
+<th>对双层实证模型的支撑作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>游客明确因赶时间而改变用餐安排</td>
+<td style="text-align: right;">1</td>
+<td>支撑第二层事件冲突调整模型（Model 4，<code>TimeConstraint_e = 1</code>）</td>
+</tr>
+<tr>
+<td>2</td>
+<td>游客明确因排队放弃或改选门店</td>
+<td style="text-align: right;">4</td>
+<td>支撑第二层事件模型（Model 4，<code>QueueFriction_e = 1</code>、<code>AdjustmentMode_e = 1</code>）</td>
+</tr>
+<tr>
+<td>3</td>
+<td>游客明确为了心仪餐厅专程绕路</td>
+<td style="text-align: right;">0</td>
+<td>首批未命中</td>
+</tr>
+<tr>
+<td>4</td>
+<td>游客叙述为保留用餐而调整游览计划</td>
+<td style="text-align: right;">0</td>
+<td>首批未命中（同帖路氹赶烟花改餐另列跨区对照）</td>
+</tr>
+<tr>
+<td>5</td>
+<td>有景点游览先后顺序及具名餐饮信息</td>
+<td style="text-align: right;">2</td>
+<td>经配图与分店坐标核定后可评估是否纳入第一层空间面板（Model 1–3）</td>
+</tr>
+</tbody>
+</table>
+<h3>首批关键事件特征与边界处理</h3>
+<ul>
+<li><strong>赶赴会合时限直接导致弃餐（第 1 类，1 篇）</strong>：一名游客从东望洋松山缆车下山后获本地人指路正宗葡国餐馆，但明确写道因同伴已在新葡京等待多时、“没空吃葡萄牙餐”而放弃就餐。因餐馆未具名，该记录归入第二层事件调整分析，不进入第一层门店坐标二元组面板。</li>
+<li><strong>历史城区排队摩擦与即时替代（第 2 类，4 篇）</strong>：一例由妈阁步行至大三巴途中，见柠檬车露与舞伎抹茶排长队且体力疲惫而果断放弃，沿路改买芒果糯米糍；一例原本最想吃安德鲁葡挞，因排队人过多放弃并改在大三巴附近其他葡挞店购买；另两例记录在大三巴街区因葡挞、鸡蛋仔排队过长（其中一例问悉需排三小时）而直接弃购。若原店分店或替代店未具名，仅编码事件层 <code>AdjustmentMode_e</code>，不强行测算路网绕行差值。</li>
+<li><strong>半岛步行序列与分头购餐（第 5 类，2 篇）</strong>：一例完整记录“新葡京→市政署→玫瑰圣母堂→大三巴”高温步行后，同行两人分头前往百乐门粉面店点餐与 Dino 汉堡购餐以节省配合时间（同帖晚间在威尼斯人为赶烟花秀就近吃葡国菜、放弃官也街的记录单列为路氹跨区事件，不混入半岛步行段）；另一例记录清晨“议事亭前地→邮政局→大三巴背面→大炮台”步行及同日到访黄枝记、添发碗仔翅、玛嘉烈、荣记豆腐与六记粥面，因正文将景点与多家餐饮分段集中叙述，须核对图序后才能确定单餐嵌入路段。</li>
+<li><strong>三类重要对照与排除边界（保留在 <code>02_事件依据.csv</code>，不计入 7 篇通过数）</strong>：① <strong>候餐超时挤压后续时间 + 路氹弃排</strong>：一例在大三巴周边泽贤记被告知等半小时、实际等候 70 分钟导致下午时间全面紧张，随后在威尼斯人因安德鲁人多且甜腻改吃杨枝金捞（威尼斯人段属路氹）；② <strong>现金门槛与关门时间弃店</strong>：一例明确想去金利食店，因懒得换现金、关门早且步行疲惫而放弃，单列为支付与体力控制对照；③ <strong>完整老城步行链但餐厅未具名</strong>：一例完整走完“新葡京→恋爱巷→玫瑰圣母堂→大三巴→大炮台→疯堂斜巷→东望洋街”，但早午两处用餐均未写出店名，暂留待查。</li>
+</ul>
+<h2>平台容量与后续采集评估</h2>
+<ol>
+<li><strong>微博适合补充“事件层冲突样本”，不适合单独设定 1,000 篇历史城区步行目标</strong>：实测检索 <code>澳门 议事亭 大三巴 步行 吃</code>（原创）在平台端仅有 2 页结果，表明微博全站同时包含“历史城区连续步行景点链 + 具名餐饮”的存量基数远小于长游记平台与小红书。强行在微博单一平台追求 1,000 篇合格帖既超出该平台有效存量，又极易因高频翻页触发账号风控。</li>
+<li><strong>推荐的跨平台组合方案</strong>：以现有 <code>4travel</code> 及港台/中文长游记（<code>PTT</code>、<code>痞客邦</code>、<code>携程</code>、<code>去哪儿</code>）为主体支撑<strong>第一层候选门店空间选择面板（Model 1–3）</strong>；将<strong>小红书补充样本（已累计 489 篇可见正文、47 篇初核通过）</strong>与<strong>微博定向冲突样本（首批 27 篇正文、7 篇初核通过）</strong>联合用于扩充<strong>第二层时间与排队冲突调整模型（Model 4）</strong>，并在回归中统一控制平台固定效应。</li>
+</ol>
+<h2>本机复核方法</h2>
+<p>本机脱敏目录为 <code>.local/微博/</code>（已被 <code>.gitignore</code> 排除，不上传原帖）。<code>01_五类初核.csv</code> 存放通过记录，<code>02_事件依据.csv</code> 存放含对照案例的逐条定位依据，<code>03_正文台账.csv</code> 保存脱敏正文，<code>04_检索去重台账.csv</code> 记录哈希指纹。运行 <code>python3 scripts/weibo_review.py</code> 可一键重验与主台账（9,168 行）及小红书台账的跨平台 SHA-256 指纹排重与 <code>0.75</code> 文本相似度检查。后续若人工补充公开原创微博，可启动本机被动录入页 <code>python3 scripts/weibo_intake.py</code>（仅监听 <code>127.0.0.1:18750</code>，不向微博发送任何网络请求）。</p></main></html>
