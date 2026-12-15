@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>何时值得换店 · 用餐决策演示</title>
+<style>
+:root{--paper:#f7f5ee;--ink:#172f35;--sea:#00675d;--amber:#a24d28;--muted:#526367;--border:#d6ddd9}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:16px/1.74 system-ui,-apple-system,"PingFang SC",sans-serif;margin:0}
+main{max-width:1020px;margin:auto;padding:26px 4vw 48px}
+nav,header,.result{border-bottom:1px solid var(--border);padding:10px 0 24px}
+nav{display:flex;justify-content:space-between;color:var(--muted);font-size:.9em}
+a{color:var(--sea);text-underline-offset:4px}
+h1,h2,p{margin:0}
+h1{font:700 clamp(26px,4.4vw,46px)/1.3 Georgia,"Songti SC",serif;margin:16px 0}
+h2{font-size:1.15em;margin:12px 0}
+small,.sub{color:var(--muted);font-size:.88em}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:22px 44px;padding:24px 0}
+label{display:flex;justify-content:space-between;gap:16px}
+output{color:var(--sea);font-weight:bold;white-space:nowrap}
+input[type=range]{width:100%;accent-color:var(--sea);margin:10px 0;cursor:pointer}
+input:focus-visible,button:focus-visible{outline:3px solid #9a6625;outline-offset:3px}
+.buttons{display:flex;gap:8px;flex-wrap:wrap}
+button{cursor:pointer;border-radius:6px;border:1px solid var(--sea);padding:9px 12px;background:transparent;color:var(--sea);font:inherit;font-size:.9em}
+button:hover{color:white;background:var(--sea)}
+.figure{background:white;padding:20px clamp(12px,3vw,32px);border:1px solid var(--border);border-radius:12px;margin-top:24px}
+.track{height:30px;position:relative;background:#edf1ee;display:flex;margin-bottom:16px}
+.rule{border-left:3px dashed var(--ink);height:44px;position:absolute;top:-7px}
+.walk{background:#d99a58}
+.wait{background:#007467}
+.meal{background:#99b5bd}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:18px;color:var(--muted);font-size:.88em}
+i{display:inline-block;width:11px;height:11px;margin-right:5px}
+.qty{display:flex;justify-content:space-between;gap:12px;padding:7px 0;font-size:.96em}
+.result{font-size:1.1em;font-weight:600;margin:12px 0;color:var(--sea)}
+footer{font-size:.91em;margin:22px 0;color:var(--muted)}
+@media(max-width:650px){.controls{grid-template-columns:1fr;gap:14px}nav,.qty{flex-wrap:wrap}main{padding:12px 5vw}}
+@media print{nav,.buttons,input{display:none}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+<main>
+<nav><a href="一小时研究讨论.html">返回研究讨论</a><span>澳门历史城区 · RQ2 教学演示</span></nav>
+<header>
+<h1>已经走到店门口，<br>还值得换一家吗？</h1>
+<p>游客已到原店 R。假设两店的餐食与用餐方式相同，下一站 B 固定。已走完的路无需重复计算。拖动滑块，比较继续等和转去 S 两种方案。</p>
+</header>
+<section class="controls">
+<div><label for="w0">留在原店还要等<output id="o0"></output></label><input type="range" id="w0" min="0" max="40" value="15"></div>
+<div><label for="w1">改选店预计要等<output id="o1"></output></label><input type="range" id="w1" min="0" max="40" value="5"></div>
+<div><label for="walk">换店额外步行<output id="o2"></output></label><input type="range" id="walk" step=".1" min="0" max="15" value="3"></div>
+<div><label for="left">扣除直达下一站后可用时间<output id="o3"></output></label><input type="range" id="left" min="0" max="60" value="22"></div>
+</section>
+<div class="buttons">
+<button type="button" data-scenario="15,5,3,22">多走能省时</button>
+<button type="button" data-scenario="6,5,4,25">留在原店更快</button>
+<button type="button" data-scenario="12,8,4,22">两种方案一样快</button>
+<button type="button" data-scenario="25,10,4,18">两家都来不及</button>
+</div>
+<section class="figure" aria-label="两种选择的预计增量耗时">
+<h2>两种方案各要占用多少时间</h2>
+<div class="legend"><span><i class="walk"></i>额外步行</span><span><i class="wait"></i>预计等待</span><span><i class="meal"></i>取餐后停留 10 分钟</span><span>虚线表示可用时间</span></div>
+<div class="qty"><b>留在 R</b><span id="v0"></span></div>
+<div class="track" aria-hidden="true"><span class="walk"></span><span class="wait"></span><span class="meal"></span><span class="rule"></span></div>
+<div class="qty"><b>改去 S</b><span id="v1"></span></div>
+<div class="track" aria-hidden="true"><span class="walk"></span><span class="wait"></span><span class="meal"></span><span class="rule"></span></div>
+<p class="result" id="result" aria-live="polite"></p>
+<p id="boundary"></p>
+</section>
+<footer>全部数值均为演示假设，与样本记录分开。图中把用餐停留固定为 10 分钟，仅为了看清等待和步行之间的关系。真实事件还须核对是否有空位、能否外带、预计时间何时获知，以及游客是否愿意放弃原店。这里不预测个体偏好。</footer>
+<noscript>请启用浏览器 JavaScript 查看演示。相同就餐方式下，改选能节省的等待时间若超过换店的额外步行时间，改选就更快。</noscript>
+</main>
+<script>
+const get=id=>document.getElementById(id)
+const inputs=['w0','w1','walk','left'].map(get)
+const fmt=x=>Number(x.toFixed(1))+' 分钟'
+function compute(a,b,w,t) {
+  const old=a+10, next=b+w+10, delta=Math.round((old-next)*10)/10
+  let msg=old<=t?(next<=t?'两种安排都来得及。':'只有留在原店来得及。'):(next<=t?'只有换店来得及。':'两种安排都来不及，需另找方案或调整计划。')
+  return {old,next,delta,msg}
+}
+function update(){
+  const vals=inputs.map(el=>Number(el.value))
+  const [a,b,w,t]=vals, {old,next,delta,msg}=compute(a,b,w,t)
+  vals.forEach((v,k)=>get('o'+k).textContent=fmt(v))
+  const scale=Math.max(30,old,next,t)*1.08
+  document.querySelectorAll('.track').forEach((el,k)=>{
+    const values=k?[w,b,10]:[0,a,10]
+    values.forEach((v,n)=>el.children[n].style.width=100*v/scale+'%')
+    el.children[3].style.left=100*t/scale+'%'
+    const spend=k?next:old
+    get('v'+k).textContent=fmt(spend)+' · '+(t>=spend?'还剩 ':'超出 ')+fmt(Math.abs(t-spend))
+  })
+  get('result').textContent=(delta===0?'两种方案一样快。':(delta>0?'改选省时 ':'留在原店省时 ')+fmt(Math.abs(delta))+'。')+msg
+  get('boundary').textContent='在这组假设下，改选店预计等候 '+fmt(b)+'，额外步行 '+fmt(w)+'。只有原店剩余等待超过 '+fmt(b+w)+'，换店才更快。'
+}
+inputs.forEach(e=>e.addEventListener('input',update))
+document.querySelectorAll('[data-scenario]').forEach(e=>e.addEventListener('click',()=>{
+  e.dataset.scenario.split(',').forEach((v,i)=>inputs[i].value=v)
+  update()
+}))
+update()
+</script>
+</html>

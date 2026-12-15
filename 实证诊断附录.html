@@ -1,0 +1,325 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>游客用餐绕行决策 · 实证诊断附录</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#faf9f5;color:#202b2a;font:17px/1.85 system-ui,-apple-system,sans-serif}
+main,nav{max-width:990px;margin:auto;padding:0 5%}main{padding-bottom:5em}nav{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;padding-top:20px}
+a{color:#09675e;text-underline-offset:.25em}h1{font:700 clamp(24px,4vw,35px)/1.45 serif;margin:1.15em 0 .4em;letter-spacing:.02em}h2{margin-top:2.3em;padding-top:.7em;border-top:2px solid #185b53;color:#184e49;font-size:1.42em}h3{font-size:1.18em;margin:1.7em 0 .6em}p{margin:1em 0}blockquote{background:#e6f0ec;margin:1em 0;padding:.3em 1.4em;border-left:4px solid #09675e;font-weight:bold}table{width:100%;border-collapse:collapse;line-height:1.6;font-size:15px}td,th{text-align:left;vertical-align:top;padding:.7em;border-bottom:1px solid #bfcbc7}th{background:#e7eeec;color:#08483e}tr:nth-child(2n){background:#fff}td:first-child{min-width:115px}li{margin-bottom:8px}code{font-size:.9em}
+@media(max-width:670px){table{display:block;overflow:auto}td{min-width:174px}body{font-size:16px}}@media print{body{font-size:11pt;background:white}nav{display:none}table{font-size:10pt}tr,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}}
+</style><nav><a href="一小时研究讨论.html">本轮研究讨论</a><a href="实证诊断附录.html">实证诊断</a><a href="用餐决策演示.html">互动演示</a><a href="引言与实证设计.html">最新引言与变量设计</a><a href="打开Overleaf项目.html">Overleaf 启动台</a><a href="literature/文献检索.html">检索 58 条文献</a><a href="literature/证据索引.csv">证据表</a><a href="prompts/研究任务.md">研究提示词</a><a href="https://github.com/yqdiao/macau-tourist-dining-detours">GitHub 仓库</a></nav><main><h1>游客用餐决策实证诊断附录</h1>
+<p><a href="一小时研究讨论.html">返回研究讨论</a>　·　<a href="游客决策三问与实证核查.html">原三问与假设</a></p>
+<p>本附录用于复核探索性结果。没有更改原始标签或补造选择。被报告的店作为目标，其他店只是地图上的潜在候选。既缺少未提及门店的真实到访状态，也没有游客实际考虑过的完整清单。</p>
+<h2>1　分母及其来源</h2>
+<table>
+<thead>
+<tr>
+<th>范围</th>
+<th style="text-align: right;">记录数</th>
+<th>处理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>两机合并行程</td>
+<td style="text-align: right;">1,255</td>
+<td>有 830 条可在本机精确找回正文。其中 265 条属于 394 条主行程。</td>
+</tr>
+<tr>
+<td>路线完整且全部报告用餐匹配到候选名录</td>
+<td style="text-align: right;">415</td>
+<td>尚未按时间筛选。其中 345 条只报告一家，另有 66、3、1 条分别报告 2、3、4 家。</td>
+</tr>
+<tr>
+<td>全部报告店在全天最小绕行 15 分钟范围内</td>
+<td style="text-align: right;">394</td>
+<td>原表 06 保留 69,280 个组合、463 个正例。</td>
+</tr>
+<tr>
+<td>同时可用于 10、15、20 分钟比较</td>
+<td style="text-align: right;">374</td>
+<td>原表 09 有 441 个正例，不随比较范围改变。</td>
+</tr>
+<tr>
+<td>主表中有明确餐前餐后关系且唯一匹配一段</td>
+<td style="text-align: right;">41</td>
+<td>29 条可回查本机原文。6 条只有单一路段。</td>
+</tr>
+<tr>
+<td>可比较当前和全天路线的多段记录</td>
+<td style="text-align: right;">35</td>
+<td>15 家目标店，29 组有向端点。24 条可回查正文，18 条未被列入双机差异表。</td>
+</tr>
+<tr>
+<td>主表外使用相同文字规则额外匹配</td>
+<td style="text-align: right;">19</td>
+<td>17 条路线完整，1 条部分可算，1 条不可算。主表外单独评分，不增加 394 或 35。</td>
+</tr>
+</tbody>
+</table>
+<p>额外 17 条中，16 条的行程另有未能明确匹配或名录外的用餐记录，1 条的目标店超过全天 15 分钟。故只给目标餐打分，不能把这些行程中的所有其他店都编码成真实未选。</p>
+<h2>2　第一问，样本选择与门店集中度</h2>
+<p><strong>候选集的构造。</strong> 以 415 条为起点，把同一行程报告的门店作为一整组，在报告家数相同的行程之间随机交换。保留各条游线、报告家数和全部店的出现频数。置换后重新执行“全部已报告店必须在 10 分钟内”的规则，再在这批行程上把候选扩大到 15、20 分钟。每次置换入选行程数可变，未强制固定为 374。</p>
+<p>给定行程内的报告数 k，仅有绕行一个解释变量时，零系数下的条件对数似然导数等于各行程的“已报告门店绕行分钟合计 − k × 候选平均分钟”的总和。利用对数似然的凹性判断上升方向。表中报告每条入选行程的平均导数，<strong>不是回归系数</strong>。</p>
+<table>
+<thead>
+<tr>
+<th>组别</th>
+<th style="text-align: right;">合格行程数</th>
+<th style="text-align: right;">10 分钟</th>
+<th style="text-align: right;">15 分钟</th>
+<th style="text-align: right;">20 分钟</th>
+<th style="text-align: right;">方向为正、负、负</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>真实记录</td>
+<td style="text-align: right;">374</td>
+<td style="text-align: right;">0.505</td>
+<td style="text-align: right;">−1.260</td>
+<td style="text-align: right;">−3.302</td>
+<td style="text-align: right;">是</td>
+</tr>
+<tr>
+<td>按报告家数置换，中位数</td>
+<td style="text-align: right;">351</td>
+<td style="text-align: right;">1.069</td>
+<td style="text-align: right;">−0.648</td>
+<td style="text-align: right;">−2.670</td>
+<td style="text-align: right;">10,000 / 10,000</td>
+</tr>
+<tr>
+<td>再区分平台组与年代，中位数</td>
+<td style="text-align: right;">353</td>
+<td style="text-align: right;">1.027</td>
+<td style="text-align: right;">−0.700</td>
+<td style="text-align: right;">−2.726</td>
+<td style="text-align: right;">10,000 / 10,000</td>
+</tr>
+</tbody>
+</table>
+<p>平台组区分 4travel 与其他，年代区分 2020 年前、2020 年起和日期不明。单条记录的层内没有可交换的对象。随机交换无法保持真实的地域偏好、餐别、营业期和作者构成。真实入选数和导数的幅度仍与置换中位数不同。此诊断只说明同一方向组合可以由筛选过程产生，不能证明游客不考虑路程。</p>
+<p><strong>另一个空间对照。</strong> 取 345 条单店行程，比较任意两条行程按原报告配对与交换两店后合计绕行的差异。要求两家店不同、四条路径都符合相同范围。原配对较短记 1，较长记 0，持平记 0.5。最常出现的一店占 122/345。下表的配对共享行程与门店，不能把配对数当独立样本量。</p>
+<table>
+<thead>
+<tr>
+<th>四条路径均须符合</th>
+<th style="text-align: right;">有效配对</th>
+<th style="text-align: right;">原配对加权得分</th>
+<th style="text-align: right;">排除最高频店后</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10 分钟</td>
+<td style="text-align: right;">34,404</td>
+<td style="text-align: right;">0.586</td>
+<td style="text-align: right;">0.627</td>
+</tr>
+<tr>
+<td>15 分钟</td>
+<td style="text-align: right;">41,638</td>
+<td style="text-align: right;">0.613</td>
+<td style="text-align: right;">0.657</td>
+</tr>
+<tr>
+<td>20 分钟</td>
+<td style="text-align: right;">46,551</td>
+<td style="text-align: right;">0.631</td>
+<td style="text-align: right;">0.669</td>
+</tr>
+<tr>
+<td>只要求可达</td>
+<td style="text-align: right;">50,600</td>
+<td style="text-align: right;">0.633</td>
+<td style="text-align: right;">0.671</td>
+</tr>
+</tbody>
+</table>
+<p>这个对照固定了两家店的身份，与面板中大量未被任何人报告过的候选不是同一个比较。配对得分大于 0.5 提示原来的店与路线更相配，但路线可能因店而定。</p>
+<h2>3　第一问，预测比较</h2>
+<p>用相同路线和候选店，分别估计三种单斜率条件选择模型。参考频数取自 345 条单店行程中剔除所有与原 41 条重合的记录，余 313 条。固定门店项为 <code>log(被报告频数 + 0.5)</code>，避免零频数。它控制这批游记中门店的常见程度，不等于历史客流。每个验证折重新估计绕行系数。三种预测均使用已由文本定位的用餐阶段，不用于预测游客何时饿。</p>
+<table>
+<thead>
+<tr>
+<th>对照</th>
+<th>估计样本与验证方式</th>
+<th style="text-align: right;">当餐减全天的平均预测对数概率</th>
+<th style="text-align: right;">当餐较高</th>
+<th>95% 重抽分位区间</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>无频数项</td>
+<td>35 餐，按行程留一</td>
+<td style="text-align: right;">+0.206</td>
+<td style="text-align: right;">26/35</td>
+<td>[0.069, 0.362]</td>
+</tr>
+<tr>
+<td>无频数项</td>
+<td>35 餐，按目标店留一组</td>
+<td style="text-align: right;">+0.188</td>
+<td style="text-align: right;">27/35</td>
+<td>[−0.008, 0.444]</td>
+</tr>
+<tr>
+<td>有频数项</td>
+<td>35 餐，按行程留一</td>
+<td style="text-align: right;">+0.185</td>
+<td style="text-align: right;">27/35</td>
+<td>[0.049, 0.333]</td>
+</tr>
+<tr>
+<td>有频数项</td>
+<td>18 餐，无两机差异，按行程留一</td>
+<td style="text-align: right;">+0.115</td>
+<td style="text-align: right;">16/18</td>
+<td>[−0.061, 0.286]</td>
+</tr>
+<tr>
+<td>有频数项</td>
+<td>14 餐，原文提示筛查后按行程留一</td>
+<td style="text-align: right;">+0.176</td>
+<td style="text-align: right;">10/14</td>
+<td>[−0.101, 0.490]</td>
+</tr>
+<tr>
+<td>有频数项</td>
+<td>35 餐，按目标店留一组并重抽频数来源</td>
+<td style="text-align: right;">+0.176</td>
+<td style="text-align: right;">26/35</td>
+<td>[−0.071, 0.468]</td>
+</tr>
+<tr>
+<td>有频数项</td>
+<td>35 餐，按有向端点留一组并重抽频数来源</td>
+<td style="text-align: right;">+0.182</td>
+<td style="text-align: right;">27/35</td>
+<td>[0.060, 0.343]</td>
+</tr>
+</tbody>
+</table>
+<p>前五项每组 2,000 次，末两项各 5,000 次。每次保留同一行程或同一组的全部重复抽样记录在同一折，避免训练时看到验证行程的重复项。目标店分折的门店在独立频数来源中仍可出现。区间反映已观察样本在指定分组方式下的变动，不能消除游记入样偏差。按店仅 15 组，结果对少数店敏感。表内多项分析使用重叠样本。</p>
+<p><strong>文本敏感性筛查。</strong> 24 餐有本地正文。本轮回查后，对 4 餐涉及相邻多次消费或另店尝试、3 餐端点待核、1 餐预约、1 餐团队安排及 1 餐实际改线作提醒。暂时拿掉这 10 餐，剩余 14 餐重估。该规则是在看过资料后进行的探索性排查，14 餐仍需分店和步行复核，不能称为预注册的高质量样本。</p>
+<p><strong>剩余游线。</strong> 在原 35 餐中，剔除过去路段使 29 餐至少一家候选的成本改变，再剔除未来路段使 25 餐至少一家改变。对已报告目标店本身，分别有 13 和 7 餐发生变化。只有当行程当前点已知时，这种区分才有意义。</p>
+<table>
+<thead>
+<tr>
+<th>固定频数来源，2,000 次重抽</th>
+<th style="text-align: right;">全天到剩余</th>
+<th style="text-align: right;">剩余到当餐</th>
+<th style="text-align: right;">全天到当餐</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>按行程留一，平均改善</td>
+<td style="text-align: right;">0.055</td>
+<td style="text-align: right;">0.130</td>
+<td style="text-align: right;">0.185</td>
+</tr>
+<tr>
+<td>按行程重抽区间</td>
+<td style="text-align: right;">[−0.017, 0.171]</td>
+<td style="text-align: right;">[0.019, 0.245]</td>
+<td style="text-align: right;">[0.059, 0.342]</td>
+</tr>
+<tr>
+<td>按目标店留一组，平均改善</td>
+<td style="text-align: right;">0.074</td>
+<td style="text-align: right;">0.102</td>
+<td style="text-align: right;">0.176</td>
+</tr>
+<tr>
+<td>按目标店重抽区间</td>
+<td style="text-align: right;">[−0.053, 0.269]</td>
+<td style="text-align: right;">[−0.131, 0.320]</td>
+<td style="text-align: right;">[−0.070, 0.457]</td>
+</tr>
+</tbody>
+</table>
+<p>5 餐在首段，9 餐在末段，只取中间段 21 餐重估，平均净改善 0.227，17 餐提升。每套模型各自估计系数，所以某一餐即使测量相同，预测也可能不同。作为额外对照，仅用当餐模型的同一系数，把该餐所在段替换为紧邻前后段并取两侧平均，35 餐中有 28 餐实际对应段得分较高。不能把该对照解释为事前真实可选路段。</p>
+<p><strong>主表外评分。</strong> 先去掉与额外 17 条有重合的频数来源，余 312 条。仅在原 35 条上拟合，不用新增目标调参。取两种测量都可达的门店，17 餐共 6,511 个组合。加频数后，全天与当餐平均对数概率分别为 −3.499 和 −3.231，14/17 提升。改用全天 15 分钟筛选可留下 16 餐，14 餐提升。跨样本、跨候选数不能直接比较分值高低。额外 17 餐有 9 餐能回查本机原文，本轮已定位到相应餐饮片段。另 8 餐仍依赖原编码表。找到餐饮片段并不代表完整步行经过已经确认。</p>
+<h2>4　第二问，从何处重新计算</h2>
+<table>
+<thead>
+<tr>
+<th>同一次改店事件</th>
+<th style="text-align: right;">下一站定位一</th>
+<th style="text-align: right;">下一站定位二</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>两店之间步行</td>
+<td style="text-align: right;">23.63 米</td>
+<td style="text-align: right;">23.63 米</td>
+</tr>
+<tr>
+<td>从上一站直接选择替代店，相对直接去原店多走</td>
+<td style="text-align: right;">36.93 米</td>
+<td style="text-align: right;">0.60 米</td>
+</tr>
+<tr>
+<td>已到原店后再转去替代店，相对留下多走</td>
+<td style="text-align: right;">42.10 米</td>
+<td style="text-align: right;">5.77 米</td>
+</tr>
+<tr>
+<td>从替代店步行到下一站，按 1.2 米/秒估算</td>
+<td style="text-align: right;">4.39 分钟</td>
+<td style="text-align: right;">4.79 分钟</td>
+</tr>
+</tbody>
+</table>
+<p>该例为 2015 年游记，用 2026 年 12 月路网快照及两种建筑物代表点重建。下一站接驳距离约 41 与 48 米。原店定位与出入口均有不确定性。两种结果是情境敏感性范围，不能把 5.77 米当成精确测量，也不能据此声称实际路线显著更长。离店后约五分钟为原文自述，只作合理性检查。</p>
+<p>另一个见队离开的案例，按前后两处地标测得经原店新增约 69 米。原文有计划及放弃，没有硬时限。能辅助解释少绕路仍会放弃，不能据此判定游客赶时间。</p>
+<h2>5　本机复核方法</h2>
+<p>原项目与仓库并列，保留原数据目录、复现脚本和 OSM 快照。模型依赖 NumPy、SciPy、Shapely 和 osmium。公开仓库无原始帖子。脚本只在本机写入私有核查表，重新运行同名分析会刷新该表。</p>
+<table>
+<thead>
+<tr>
+<th>运行命令</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>python3 scripts/meal_cues.py</code></td>
+<td>本机回查正文，定位词前后各最多 85 字符内须出现餐饮词。重复命中和异地段仍需逐条判别。</td>
+</tr>
+<tr>
+<td><code>python3 scripts/rq1_shuffle.py</code></td>
+<td>表 01、03、05、09 的重筛与两组各 10,000 次置换。</td>
+</tr>
+<tr>
+<td><code>python3 scripts/rq1_diagnostics.py</code></td>
+<td>路网重算、交叉配对、其他路段及分组复核。</td>
+</tr>
+<tr>
+<td><code>python3 scripts/rq1_resample.py --reps 2000</code></td>
+<td>不加频数的按行程及按店重抽，另做相邻路段对照。</td>
+</tr>
+<tr>
+<td><code>python3 scripts/rq1_benchmark.py --reps 2000</code></td>
+<td>固定频数基准，只有本机存在 24 餐原文复核表时才加跑 14 餐分析。</td>
+</tr>
+<tr>
+<td><code>python3 scripts/rq1_group_check.py --reps 5000</code></td>
+<td>按目标店或有向端点分组，同时重抽频数来源。</td>
+</tr>
+<tr>
+<td><code>python3 scripts/rq1_timing.py --reps 2000</code></td>
+<td>比较全天、剩余和当餐三种测量。</td>
+</tr>
+<tr>
+<td><code>python3 scripts/rq1_transfer.py</code></td>
+<td>主表外补充评分。</td>
+</tr>
+<tr>
+<td><code>python3 scripts/decision_point.py A R B --next-shop S</code></td>
+<td>将字母替换为本机节点表的 OSM 键，比较两处决定位置。</td>
+</tr>
+</tbody>
+</table>
+<p>本机核查包包含去重后的分流表、原文定位、复算节点、逐餐分值与重抽结果。关键词的 1,622 个命中是待判读片段。19 篇原游记和 14 篇小红书中的重点材料为目的性选取，不能用于计算行为发生率。</p></main></html>
