@@ -1,0 +1,4 @@
+interface:
+  display_name: "游记逐图核查"
+  short_description: "按原帖顺序逐图留证，核对图注、用餐事件与漏读记录，生成本机核查页"
+  default_prompt: "用 $post-photo-evidence 核对选定游记的每张正文图片，生成可回查的证据表并列出遗漏。"
