@@ -1,0 +1,291 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="研究脑图" id="macau">
+    <mxGraphModel page="1" pageScale="1" pageWidth="1840" pageHeight="1240" grid="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" vertex="1" value="时间约束下游客的用餐绕行决策研究" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=45;fontColor=#102E40;fontStyle=1;spacing=0;">
+          <mxGeometry x="58" y="30.5" width="1060" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" parent="1" vertex="1" value="基于澳门历史城区公开游记与步行路网的分析" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=27;fontColor=#4C6676;fontStyle=0;spacing=0;">
+          <mxGeometry x="61" y="98.5" width="1130" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="field" parent="1" vertex="1" value="旅游消费者行为   /   游客时空行为" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=right;verticalAlign=middle;fontFamily=PingFang SC;fontSize=26;fontColor=#007667;fontStyle=1;spacing=0;">
+          <mxGeometry x="1210" y="78.5" width="575" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="top" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#CCDBE1;strokeWidth=2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="161" as="sourcePoint" />
+            <mxPoint x="1780" y="161" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branchwho" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#66B6A5;strokeWidth=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" source="root" target="who">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="392" y="600" as="sourcePoint" />
+            <mxPoint x="502" y="285" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="449" y="600" />
+              <mxPoint x="445" y="285" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="linewho0" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#66B6A5;strokeWidth=3;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" source="who" target="dotwho0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="732" y="285" as="sourcePoint" />
+            <mxPoint x="804" y="212" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="769" y="285" />
+              <mxPoint x="767" y="212" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dotwho0" parent="1" vertex="1" value="" style="ellipse;fillColor=#007667;strokeColor=none;">
+          <mxGeometry x="804" y="205" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="keywho0" parent="1" vertex="1" value="决策主体" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=28;fontColor=#007667;fontStyle=1;spacing=0;">
+          <mxGeometry x="839" y="193.0" width="208" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="pwho0" parent="1" vertex="1" value="在澳门历史城区步行游览、自主安排用餐的游客" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=26;fontColor=#243E50;fontStyle=0;spacing=0;">
+          <mxGeometry x="1054" y="194.5" width="770" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="linewho1" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#66B6A5;strokeWidth=3;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" source="who" target="dotwho1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="732" y="285" as="sourcePoint" />
+            <mxPoint x="804" y="285" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dotwho1" parent="1" vertex="1" value="" style="ellipse;fillColor=#007667;strokeColor=none;">
+          <mxGeometry x="804" y="278" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="keywho1" parent="1" vertex="1" value="分析单位" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=28;fontColor=#007667;fontStyle=1;spacing=0;">
+          <mxGeometry x="839" y="266.0" width="208" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="pwho1" parent="1" vertex="1" value="一次用餐决定，包括明确改选或放弃的经历" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=26;fontColor=#243E50;fontStyle=0;spacing=0;">
+          <mxGeometry x="1054" y="267.5" width="770" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="linewho2" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#66B6A5;strokeWidth=3;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" source="who" target="dotwho2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="732" y="285" as="sourcePoint" />
+            <mxPoint x="804" y="358" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="769" y="285" />
+              <mxPoint x="767" y="358" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dotwho2" parent="1" vertex="1" value="" style="ellipse;fillColor=#007667;strokeColor=none;">
+          <mxGeometry x="804" y="351" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="keywho2" parent="1" vertex="1" value="比较对象" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=28;fontColor=#007667;fontStyle=1;spacing=0;">
+          <mxGeometry x="839" y="339.0" width="208" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="pwho2" parent="1" vertex="1" value="同一段行程中，游客明确提到的原计划与备选方案" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=26;fontColor=#243E50;fontStyle=0;spacing=0;">
+          <mxGeometry x="1054" y="340.5" width="770" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="who" parent="1" vertex="1" value="研究对象" style="rounded=1;absoluteArcSize=1;arcSize=40;whiteSpace=wrap;html=0;overflow=visible;fillColor=#007667;strokeColor=none;align=center;verticalAlign=middle;fontFamily=PingFang SC;fontSize=31;fontColor=#FFFFFF;fontStyle=1;spacing=0;">
+          <mxGeometry x="502" y="242.0" width="230" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="branchrq" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#82A4DA;strokeWidth=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" source="root" target="rq">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="392" y="600" as="sourcePoint" />
+            <mxPoint x="502" y="560" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="449" y="600" />
+              <mxPoint x="445" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="linerq0" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#82A4DA;strokeWidth=3;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" source="rq" target="dotrq0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="732" y="560" as="sourcePoint" />
+            <mxPoint x="804" y="483" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="769" y="560" />
+              <mxPoint x="767" y="483" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dotrq0" parent="1" vertex="1" value="" style="ellipse;fillColor=#2756A6;strokeColor=none;">
+          <mxGeometry x="804" y="476" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="keyrq0" parent="1" vertex="1" value="RQ1   时间分配" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=28;fontColor=#2756A6;fontStyle=1;spacing=0;">
+          <mxGeometry x="839" y="464.0" width="208" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="qrq0" parent="1" vertex="1" value="下一站有明确时限，游客会调整什么？" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=29;fontColor=#102E40;fontStyle=1;spacing=0;">
+          <mxGeometry x="1054" y="440.5" width="770" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="prq0" parent="1" vertex="1" value="换家顺路的店、改为外带、缩短游览，还是推迟或放弃用餐？" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=24;fontColor=#4C6676;fontStyle=0;spacing=0;">
+          <mxGeometry x="1054" y="492.5" width="774" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="linerq1" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#82A4DA;strokeWidth=3;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" source="rq" target="dotrq1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="732" y="560" as="sourcePoint" />
+            <mxPoint x="804" y="635" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="769" y="560" />
+              <mxPoint x="767" y="635" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dotrq1" parent="1" vertex="1" value="" style="ellipse;fillColor=#2756A6;strokeColor=none;">
+          <mxGeometry x="804" y="628" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="keyrq1" parent="1" vertex="1" value="RQ2   规划顺序" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=28;fontColor=#2756A6;fontStyle=1;spacing=0;">
+          <mxGeometry x="839" y="616.0" width="208" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="qrq1" parent="1" vertex="1" value="先定游线还是先选餐厅，怎样影响用餐安排？" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=29;fontColor=#102E40;fontStyle=1;spacing=0;">
+          <mxGeometry x="1054" y="592.5" width="770" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="prq1" parent="1" vertex="1" value="同样是顺路，可能是沿线选店，也可能是围绕餐厅安排行程。" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=24;fontColor=#4C6676;fontStyle=0;spacing=0;">
+          <mxGeometry x="1054" y="644.5" width="774" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="rq" parent="1" vertex="1" value="研究问题" style="rounded=1;absoluteArcSize=1;arcSize=40;whiteSpace=wrap;html=0;overflow=visible;fillColor=#2756A6;strokeColor=none;align=center;verticalAlign=middle;fontFamily=PingFang SC;fontSize=31;fontColor=#FFFFFF;fontStyle=1;spacing=0;">
+          <mxGeometry x="502" y="517.0" width="230" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="branchhow" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#D8A16F;strokeWidth=6;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" source="root" target="how">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="392" y="600" as="sourcePoint" />
+            <mxPoint x="502" y="930" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="449" y="600" />
+              <mxPoint x="445" y="930" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="linehow0" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#D8A16F;strokeWidth=3;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" source="how" target="dothow0">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="732" y="930" as="sourcePoint" />
+            <mxPoint x="804" y="750" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="769" y="930" />
+              <mxPoint x="767" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dothow0" parent="1" vertex="1" value="" style="ellipse;fillColor=#97511B;strokeColor=none;">
+          <mxGeometry x="804" y="743" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="keyhow0" parent="1" vertex="1" value="01   还原计划" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=28;fontColor=#97511B;fontStyle=1;spacing=0;">
+          <mxGeometry x="839" y="731.0" width="208" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="phow0" parent="1" vertex="1" value="确认是否已选定餐厅、下一站及最晚抵达时间" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=26;fontColor=#243E50;fontStyle=0;spacing=0;">
+          <mxGeometry x="1054" y="732.5" width="770" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="linehow1" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#D8A16F;strokeWidth=3;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" source="how" target="dothow1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="732" y="930" as="sourcePoint" />
+            <mxPoint x="804" y="822" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="769" y="930" />
+              <mxPoint x="767" y="822" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dothow1" parent="1" vertex="1" value="" style="ellipse;fillColor=#97511B;strokeColor=none;">
+          <mxGeometry x="804" y="815" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="keyhow1" parent="1" vertex="1" value="02   解释权衡" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=28;fontColor=#97511B;fontStyle=1;spacing=0;">
+          <mxGeometry x="839" y="803.0" width="208" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="phow1" parent="1" vertex="1" value="先判断能否按时抵达，再权衡用餐收益与步行、等候耗时" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=26;fontColor=#243E50;fontStyle=0;spacing=0;">
+          <mxGeometry x="1054" y="804.5" width="770" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="linehow2" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#D8A16F;strokeWidth=3;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" source="how" target="dothow2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="732" y="930" as="sourcePoint" />
+            <mxPoint x="804" y="894" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="769" y="930" />
+              <mxPoint x="767" y="894" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dothow2" parent="1" vertex="1" value="" style="ellipse;fillColor=#97511B;strokeColor=none;">
+          <mxGeometry x="804" y="887" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="keyhow2" parent="1" vertex="1" value="03   对照行动" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=28;fontColor=#97511B;fontStyle=1;spacing=0;">
+          <mxGeometry x="839" y="875.0" width="208" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="phow2" parent="1" vertex="1" value="对照原计划与实际选择，辨认游客改变了哪项安排" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=26;fontColor=#243E50;fontStyle=0;spacing=0;">
+          <mxGeometry x="1054" y="876.5" width="770" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="linehow3" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#D8A16F;strokeWidth=3;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" source="how" target="dothow3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="732" y="930" as="sourcePoint" />
+            <mxPoint x="804" y="966" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="769" y="930" />
+              <mxPoint x="767" y="966" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dothow3" parent="1" vertex="1" value="" style="ellipse;fillColor=#97511B;strokeColor=none;">
+          <mxGeometry x="804" y="959" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="keyhow3" parent="1" vertex="1" value="04   核对证据" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=28;fontColor=#97511B;fontStyle=1;spacing=0;">
+          <mxGeometry x="839" y="947.0" width="208" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="phow3" parent="1" vertex="1" value="从文字提取理由，用图片核对场景，用路网估算绕行时间" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=26;fontColor=#243E50;fontStyle=0;spacing=0;">
+          <mxGeometry x="1054" y="948.5" width="770" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="linehow4" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#D8A16F;strokeWidth=3;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" source="how" target="dothow4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="732" y="930" as="sourcePoint" />
+            <mxPoint x="804" y="1038" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="769" y="930" />
+              <mxPoint x="767" y="1038" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dothow4" parent="1" vertex="1" value="" style="ellipse;fillColor=#97511B;strokeColor=none;">
+          <mxGeometry x="804" y="1031" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="keyhow4" parent="1" vertex="1" value="05   检验解释" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=28;fontColor=#97511B;fontStyle=1;spacing=0;">
+          <mxGeometry x="839" y="1019.0" width="208" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="phow4" parent="1" vertex="1" value="比较两种规划顺序，排查售罄、口味等其他原因" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=26;fontColor=#243E50;fontStyle=0;spacing=0;">
+          <mxGeometry x="1054" y="1020.5" width="770" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="linehow5" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#D8A16F;strokeWidth=3;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" source="how" target="dothow5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="732" y="930" as="sourcePoint" />
+            <mxPoint x="804" y="1110" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="769" y="930" />
+              <mxPoint x="767" y="1110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dothow5" parent="1" vertex="1" value="" style="ellipse;fillColor=#97511B;strokeColor=none;">
+          <mxGeometry x="804" y="1103" width="14" height="14" as="geometry" />
+        </mxCell>
+        <mxCell id="keyhow5" parent="1" vertex="1" value="06   管理应用" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=28;fontColor=#97511B;fontStyle=1;spacing=0;">
+          <mxGeometry x="839" y="1091.0" width="208" height="38" as="geometry" />
+        </mxCell>
+        <mxCell id="phow5" parent="1" vertex="1" value="商铺可提示候餐和取餐时间，政府可完善步行与接驳指引" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=26;fontColor=#243E50;fontStyle=0;spacing=0;">
+          <mxGeometry x="1054" y="1092.5" width="770" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="how" parent="1" vertex="1" value="研究逻辑链条" style="rounded=1;absoluteArcSize=1;arcSize=40;whiteSpace=wrap;html=0;overflow=visible;fillColor=#97511B;strokeColor=none;align=center;verticalAlign=middle;fontFamily=PingFang SC;fontSize=31;fontColor=#FFFFFF;fontStyle=1;spacing=0;">
+          <mxGeometry x="502" y="887.0" width="230" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="root" parent="1" vertex="1" value="游客赶时间时，&#10;如何安排一顿饭？" style="rounded=1;absoluteArcSize=1;arcSize=52;whiteSpace=wrap;html=0;overflow=visible;fillColor=#102E40;strokeColor=none;align=center;verticalAlign=middle;fontFamily=PingFang SC;fontSize=36;fontColor=#FFFFFF;fontStyle=1;spacing=0;">
+          <mxGeometry x="46" y="518.0" width="346" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="bottom" parent="1" edge="1" style="endArrow=none;startArrow=none;curved=1;strokeColor=#CCDBE1;strokeWidth=2;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="60" y="1161" as="sourcePoint" />
+            <mxPoint x="1780" y="1161" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note" parent="1" vertex="1" value="证据边界" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=24;fontColor=#007667;fontStyle=1;spacing=0;">
+          <mxGeometry x="60" y="1183.5" width="158" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="limits" parent="1" vertex="1" value="15 分钟仅用于筛选候选餐厅。要解释时间约束如何影响绕行，需将事前时限、行动理由和对应路段联系到同一次决定。" style="rounded=0;absoluteArcSize=1;arcSize=0;whiteSpace=wrap;html=0;overflow=visible;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;fontFamily=PingFang SC;fontSize=23;fontColor=#4C6676;fontStyle=0;spacing=0;">
+          <mxGeometry x="216" y="1184.5" width="1590" height="31" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
