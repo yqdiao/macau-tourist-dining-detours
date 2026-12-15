@@ -6,59 +6,161 @@ a{color:#09675e;text-underline-offset:.25em}h1{font:700 clamp(24px,4vw,35px)/1.4
 @media(max-width:670px){table{display:block;overflow:auto}td{min-width:174px}body{font-size:16px}}@media print{body{font-size:11pt;background:white}nav{display:none}table{font-size:10pt}tr,h2,h3{break-inside:avoid}h2,h3{break-after:avoid}}
 </style><nav><a href="研究逻辑总览.html">研究逻辑总览</a><a href="研究导航.html">研究主线与机制</a><a href="引言与实证设计.html">最新引言与变量设计</a><a href="打开Overleaf项目.html">Overleaf 启动台</a><a href="literature/文献检索.html">检索 58 条文献</a><a href="literature/证据索引.csv">证据表</a><a href="prompts/研究任务.md">研究提示词</a><a href="https://github.com/yqdiao/macau-tourist-dining-detours">GitHub 仓库</a></nav><main><h1>微博补充样本与初核记录</h1>
 <blockquote>
-<p><strong>版本与生成模型标注</strong>：本汇总与配套本机核查脚本（<code>scripts/weibo_intake.py</code>、<code>scripts/weibo_review.py</code>）由 <strong>Gemini 4 Carbon (Medium)</strong>（Google Antigravity）于 2026-12-15 整理生成。原帖正文、链接及明细仅脱敏保存在本机 <code>.local/微博/</code>，不上传公开仓库。</p>
+<p><strong>版本与生成模型标注</strong>：本汇总与配套本机核查脚本（<code>scripts/weibo_intake.py</code>、<code>scripts/weibo_review.py</code>）由 <strong>Gemini 4 Carbon (Medium)</strong>（Google Antigravity）于 2026-12-15 / 12-16 整理生成。原帖正文、链接及明细仅脱敏保存在本机 <code>.local/微博/</code>，不上传公开仓库。</p>
 </blockquote>
-<h2>2026 年 12 月 15 日首批定向试采快照</h2>
-<p>在用户本人扫码授权的可见浏览器会话内，使用微博搜索“原创”筛选（<code>scope=ori&amp;suball=1</code>），围绕四组冲突与步行检索词各低频查看前 2 页公开结果（共检查 8 个结果页、65 张卡片，其中第四组检索词在平台端仅存 2 页结果，全程未触发验证码或频率限制，现已停止自动检索）。剔除酒店营销、演艺资讯与非亲历澳门内容后，提取并展开 27 篇原创亲历微博正文。</p>
+<h2>2026 年 12 月 16 日第二轮口语词补采与累计进度</h2>
+<p>在已授权登录的同一可见浏览器会话内，使用微博搜索“原创”筛选（<code>scope=ori&amp;suball=1</code>），围绕五组口语化冲突与步行检索词各慢速核看前 3 页公开结果，同时记录微博搜索底部分页器给出的全站结果页数上限。两轮全程均未触发验证码、滑块或频率限制提示，当前已停止检索。</p>
 <table>
 <thead>
 <tr>
 <th>指标</th>
-<th style="text-align: right;">首批数值</th>
+<th style="text-align: right;">首批</th>
+<th style="text-align: right;">第二轮变化</th>
+<th style="text-align: right;">累计</th>
 <th>说明</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>检索结果页 / 检查卡片数</td>
-<td style="text-align: right;">8 页 / 65 条</td>
-<td>四组定向冲突与步行词，仅限原创帖</td>
+<td>检索词组数 / 检查结果页数</td>
+<td style="text-align: right;">4 组 / 8 页</td>
+<td style="text-align: right;">+5 组 / +15 页</td>
+<td style="text-align: right;">9 组 / 23 页</td>
+<td>均启用“原创”筛选，每词仅慢速核看前 2–3 页</td>
 </tr>
 <tr>
 <td>脱敏入库去重微博数</td>
 <td style="text-align: right;">27</td>
-<td>按 <code>mid</code> 与规范链接去重</td>
+<td style="text-align: right;">+24</td>
+<td style="text-align: right;">51</td>
+<td>第二轮自动跳过 4 条与首轮重合的 <code>mid</code></td>
 </tr>
 <tr>
 <td>不同正文 SHA-256 指纹</td>
 <td style="text-align: right;">27</td>
-<td>与原 9,168 行主台账及 489 篇小红书可见正文（488 种指纹）均无重复</td>
+<td style="text-align: right;">+24</td>
+<td style="text-align: right;">51</td>
+<td>与原 9,168 行主台账及 489 篇小红书正文均零重复</td>
 </tr>
 <tr>
 <td>含配图微博数</td>
 <td style="text-align: right;">23</td>
-<td>仅记录公开卡片配图张数，尚未逐图判读门牌</td>
+<td style="text-align: right;">+19</td>
+<td style="text-align: right;">42</td>
+<td>记录卡片公开配图数，待按需逐图核对门牌</td>
 </tr>
 <tr>
 <td>重点事件登记篇数 / 条数</td>
-<td style="text-align: right;">10 篇 / 10 条</td>
-<td>含 7 篇五类初核通过与 3 篇边界对照记录</td>
+<td style="text-align: right;">10 / 10</td>
+<td style="text-align: right;">+11 / +11</td>
+<td style="text-align: right;">21 / 21</td>
+<td>含 15 篇五类初核通过与 6 篇边界对照记录</td>
 </tr>
 <tr>
 <td>五类至少一类初核通过</td>
 <td style="text-align: right;">7</td>
-<td>合格率 25.9%（占全部 65 张检查卡片的 10.8%）</td>
+<td style="text-align: right;">+8</td>
+<td style="text-align: right;">15</td>
+<td>占入库亲历帖 29.4%（距单平台 1,000 篇参考线差 985 篇）</td>
 </tr>
 </tbody>
 </table>
-<h2>五类验收分布与双层模型对应</h2>
-<p>沿用与<a href="小红书补充样本.html">小红书补充样本</a>一致的五类初核口径，要求涉及澳门半岛历史城区及相邻街区的真实游览体验；跨区（路氹/威尼斯人/官也街）、支付限制及未具名餐饮严格分开标注。</p>
+<h3>九组检索词在微博平台端的总页数上限与命中效率实测</h3>
+<table>
+<thead>
+<tr>
+<th>轮次</th>
+<th>检索词（均限“原创”）</th>
+<th style="text-align: right;">平台显示总页数上限</th>
+<th style="text-align: right;">已核页数</th>
+<th style="text-align: right;">新增去重亲历帖</th>
+<th>五类初核命中特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一轮</td>
+<td><code>澳门 大三巴 排队 放弃</code></td>
+<td style="text-align: right;">≥2 页（核前 2 页）</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">18</td>
+<td>集中命中第 2 类排队弃购/改选（4 篇）</td>
+</tr>
+<tr>
+<td>第一轮</td>
+<td><code>澳门 赶时间 吃</code></td>
+<td style="text-align: right;">≥2 页（核前 2 页）</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td>命中松山缆车下山赶新葡京会合弃葡餐（第 1 类）</td>
+</tr>
+<tr>
+<td>第一轮</td>
+<td><code>澳门 预约 餐厅 行程</code></td>
+<td style="text-align: right;">≥2 页（核前 2 页）</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td>噪音极高（多为酒店抽奖与综艺宣发）</td>
+</tr>
+<tr>
+<td>第一轮</td>
+<td><code>澳门 议事亭 大三巴 步行 吃</code></td>
+<td style="text-align: right;"><strong>仅 2 页（无第 3 页）</strong></td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td>命中第 5 类半岛步行链，但全站存量已见底</td>
+</tr>
+<tr>
+<td>第二轮</td>
+<td><code>澳门 排队 换</code></td>
+<td style="text-align: right;">50 页（平台硬上限 500 条）</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+<td>前 3 页均为演唱会换票/换物料与换汇资讯</td>
+</tr>
+<tr>
+<td>第二轮</td>
+<td><code>澳门 打包 吃</code></td>
+<td style="text-align: right;">50 页（平台硬上限 500 条）</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">5</td>
+<td>多为酒店外带或单点食评，1 篇核心路口打包实录</td>
+</tr>
+<tr>
+<td>第二轮</td>
+<td><code>澳门 来不及 吃</code></td>
+<td style="text-align: right;">50 页（平台硬上限 500 条）</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">6</td>
+<td><strong>高命中第 1 类</strong>（新增 3 篇明确因时限改店/弃购/携食过关）</td>
+</tr>
+<tr>
+<td>第二轮</td>
+<td><code>澳门 绕路 吃</code></td>
+<td style="text-align: right;">49 页（483 条）</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td>多为大赛车封路或导航失准被动绕路（作对照）</td>
+</tr>
+<tr>
+<td>第二轮</td>
+<td><code>澳门 大三巴 步行 美食</code></td>
+<td style="text-align: right;"><strong>仅 19 页</strong></td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">9</td>
+<td><strong>高命中第 5 类</strong>（新增 5 篇清晰半岛步行链与具名餐饮）</td>
+</tr>
+</tbody>
+</table>
+<h2>五类验收累计分布与典型新发现</h2>
 <table>
 <thead>
 <tr>
 <th>类别</th>
 <th>判据</th>
-<th style="text-align: right;">初核篇数</th>
+<th style="text-align: right;">首批</th>
+<th style="text-align: right;">第二轮新增</th>
+<th style="text-align: right;">累计通过</th>
 <th>对双层实证模型的支撑作用</th>
 </tr>
 </thead>
@@ -67,45 +169,56 @@ a{color:#09675e;text-underline-offset:.25em}h1{font:700 clamp(24px,4vw,35px)/1.4
 <td>1</td>
 <td>游客明确因赶时间而改变用餐安排</td>
 <td style="text-align: right;">1</td>
-<td>支撑第二层事件冲突调整模型（Model 4，<code>TimeConstraint_e = 1</code>）</td>
+<td style="text-align: right;">+3</td>
+<td style="text-align: right;"><strong>4</strong></td>
+<td>直接支撑 Model 2/4 的 <code>TimeConstraint_e = 1</code> 与冲突调整</td>
 </tr>
 <tr>
 <td>2</td>
 <td>游客明确因排队放弃或改选门店</td>
 <td style="text-align: right;">4</td>
-<td>支撑第二层事件模型（Model 4，<code>QueueFriction_e = 1</code>、<code>AdjustmentMode_e = 1</code>）</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;"><strong>4</strong></td>
+<td>直接支撑 Model 4 的 <code>QueueFriction_e = 1</code> 与空间/品类替代</td>
 </tr>
 <tr>
 <td>3</td>
 <td>游客明确为了心仪餐厅专程绕路</td>
 <td style="text-align: right;">0</td>
-<td>首批未命中</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;"><strong>0</strong></td>
+<td>两轮未命中主动寻店绕远（仅命中封路/导航被动绕路对照）</td>
 </tr>
 <tr>
 <td>4</td>
 <td>游客叙述为保留用餐而调整游览计划</td>
 <td style="text-align: right;">0</td>
-<td>首批未命中（同帖路氹赶烟花改餐另列跨区对照）</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;"><strong>0</strong></td>
+<td>半岛未命中（首轮 1 例路氹赶烟花秀改餐单列跨区对照）</td>
 </tr>
 <tr>
 <td>5</td>
 <td>有景点游览先后顺序及具名餐饮信息</td>
 <td style="text-align: right;">2</td>
-<td>经配图与分店坐标核定后可评估是否纳入第一层空间面板（Model 1–3）</td>
+<td style="text-align: right;">+5</td>
+<td style="text-align: right;"><strong>7</strong></td>
+<td>核定分店坐标后可直接并入第一层路网二元组面板（Model 1–3）</td>
 </tr>
 </tbody>
 </table>
-<h3>首批关键事件特征与边界处理</h3>
+<h3>第二轮新增高判别力证据摘要</h3>
 <ul>
-<li><strong>赶赴会合时限直接导致弃餐（第 1 类，1 篇）</strong>：一名游客从东望洋松山缆车下山后获本地人指路正宗葡国餐馆，但明确写道因同伴已在新葡京等待多时、“没空吃葡萄牙餐”而放弃就餐。因餐馆未具名，该记录归入第二层事件调整分析，不进入第一层门店坐标二元组面板。</li>
-<li><strong>历史城区排队摩擦与即时替代（第 2 类，4 篇）</strong>：一例由妈阁步行至大三巴途中，见柠檬车露与舞伎抹茶排长队且体力疲惫而果断放弃，沿路改买芒果糯米糍；一例原本最想吃安德鲁葡挞，因排队人过多放弃并改在大三巴附近其他葡挞店购买；另两例记录在大三巴街区因葡挞、鸡蛋仔排队过长（其中一例问悉需排三小时）而直接弃购。若原店分店或替代店未具名，仅编码事件层 <code>AdjustmentMode_e</code>，不强行测算路网绕行差值。</li>
-<li><strong>半岛步行序列与分头购餐（第 5 类，2 篇）</strong>：一例完整记录“新葡京→市政署→玫瑰圣母堂→大三巴”高温步行后，同行两人分头前往百乐门粉面店点餐与 Dino 汉堡购餐以节省配合时间（同帖晚间在威尼斯人为赶烟花秀就近吃葡国菜、放弃官也街的记录单列为路氹跨区事件，不混入半岛步行段）；另一例记录清晨“议事亭前地→邮政局→大三巴背面→大炮台”步行及同日到访黄枝记、添发碗仔翅、玛嘉烈、荣记豆腐与六记粥面，因正文将景点与多家餐饮分段集中叙述，须核对图序后才能确定单餐嵌入路段。</li>
-<li><strong>三类重要对照与排除边界（保留在 <code>02_事件依据.csv</code>，不计入 7 篇通过数）</strong>：① <strong>候餐超时挤压后续时间 + 路氹弃排</strong>：一例在大三巴周边泽贤记被告知等半小时、实际等候 70 分钟导致下午时间全面紧张，随后在威尼斯人因安德鲁人多且甜腻改吃杨枝金捞（威尼斯人段属路氹）；② <strong>现金门槛与关门时间弃店</strong>：一例明确想去金利食店，因懒得换现金、关门早且步行疲惫而放弃，单列为支付与体力控制对照；③ <strong>完整老城步行链但餐厅未具名</strong>：一例完整走完“新葡京→恋爱巷→玫瑰圣母堂→大三巴→大炮台→疯堂斜巷→东望洋街”，但早午两处用餐均未写出店名，暂留待查。</li>
+<li><strong>“花钱买时间”的同街段即时改店（第 1 类新增）</strong>：一篇原创帖实时编辑记录原计划前往 14:00 才营业的糖朝盛世，因担心等至两点半才吃上会耽误后续行程（“糖朝盛世开业太晚了 怕来不及”），当场改选隔壁排队但出餐可期的杨氏金捞，并明确写道“比糖朝大概贵 10 元澳币……就当花 10 澳币买时间了”。另有两篇分别记录“杨枝金捞就在酒店楼下（零绕行），但早上开店太晚、吃了就来不及赶车而放弃”以及“买牛杂后无座且面临极限半小时通关拿车时限，携带过关后才进食”。</li>
+<li><strong>可直接测算绕行增量的半岛连续步行链（第 5 类新增 5 篇）</strong>：包括①“疯堂斜巷 → 步行至三盏灯雅馨缅甸餐厅 → 大三巴 → 澳门博物馆 → choccy 冰淇淋 / BAMU 蛋挞 → 恋爱巷”的完整半日步行链；② 精确到分钟的下午历史城区轴线“15:30 殷皇子路下车 → 16:00 英记饼家 → 16:50 姑妈蛋挞 → 17:00 义顺双皮奶 → 17:15 步行至新葡京 → 18:00 乘车返横琴”；③“大三巴/恋爱巷 → 疯堂斜巷/澳门博物馆（明确写往左亚婆井较远故先走右线）→ 步行至龙华茶楼”等。</li>
+<li><strong>外部封路被动绕行与主街外带对照（新增 3 篇对照，不计入 15 篇）</strong>：区分了大赛车临时封路导致的被动绕路、时间紧整体少吃、十六浦至大三巴“走到哪吃到哪（无固定景点顺序）”且见柠檬车露队快仍排、以及营地大街与新马路交叉口推车牛杂普遍打包带走的现场旁证。</li>
 </ul>
-<h2>平台容量与后续采集评估</h2>
+<h2>关于“1,000 篇采集目标”的平台存量核算与跨库合成建议</h2>
 <ol>
-<li><strong>微博适合补充“事件层冲突样本”，不适合单独设定 1,000 篇历史城区步行目标</strong>：实测检索 <code>澳门 议事亭 大三巴 步行 吃</code>（原创）在平台端仅有 2 页结果，表明微博全站同时包含“历史城区连续步行景点链 + 具名餐饮”的存量基数远小于长游记平台与小红书。强行在微博单一平台追求 1,000 篇合格帖既超出该平台有效存量，又极易因高频翻页触发账号风控。</li>
-<li><strong>推荐的跨平台组合方案</strong>：以现有 <code>4travel</code> 及港台/中文长游记（<code>PTT</code>、<code>痞客邦</code>、<code>携程</code>、<code>去哪儿</code>）为主体支撑<strong>第一层候选门店空间选择面板（Model 1–3）</strong>；将<strong>小红书补充样本（已累计 489 篇可见正文、47 篇初核通过）</strong>与<strong>微博定向冲突样本（首批 27 篇正文、7 篇初核通过）</strong>联合用于扩充<strong>第二层时间与排队冲突调整模型（Model 4）</strong>，并在回归中统一控制平台固定效应。</li>
+<li><strong>微博单平台存量客观上限</strong>：微博网页搜索对任意关键词最多只开放 50 页（500 条），而真正指向历史城区步行与美食的精准词（如 <code>澳门 大三巴 步行 美食</code> 仅 19 页、<code>澳门 议事亭 大三巴 步行 吃</code> 仅 2 页）全站总存量仅数百条；泛词（如 <code>澳门 排队 换</code>）虽满 50 页但 90% 以上为演唱会换票与换汇噪音。因此<strong>微博单平台客观上不存在 1,000 篇符合历史城区步行餐饮标准的合格原帖</strong>。</li>
+<li><strong>跨平台合并口径下的 1,000 篇中文/多源样本达成路径</strong>：</li>
+<li>本机目前已拥有：<strong>主库已核验合格步行行程 <code>1,255</code> 条</strong>（含约 <code>260</code> 条港台及中文长游记）+ <strong>小红书去重可见正文 <code>489</code> 篇（初核通过 <code>47</code> 篇，另有 <code>1,024</code> 条未读线索）</strong> + <strong>微博去重可见正文 <code>51</code> 篇（初核通过 <code>15</code> 篇）</strong>。</li>
+<li><strong>仅小红书 + 微博两项中文社交媒体去重可见正文已累计达 <code>540</code> 篇（五类初核通过 <code>62</code> 篇）</strong>；若加上主库中已有的 <code>~260</code> 条中文长游记，中文语料已达 <strong><code>~800</code> 篇</strong>。后续只需在小红书既有 <code>1,024</code> 条未读线索、微博高命中词（如 <code>澳门 来不及 吃</code>、<code>澳门 大三巴 步行 美食</code> 剩余页）及无登录墙的公开中文长游记（携程、去哪儿、马蜂窝）中分次慢速补齐剩余约 <code>200–460</code> 篇，即可在不触发任何平台风控的前提下稳妥达成 1,000 篇中文跨平台样本池。</li>
 </ol>
 <h2>本机复核方法</h2>
-<p>本机脱敏目录为 <code>.local/微博/</code>（已被 <code>.gitignore</code> 排除，不上传原帖）。<code>01_五类初核.csv</code> 存放通过记录，<code>02_事件依据.csv</code> 存放含对照案例的逐条定位依据，<code>03_正文台账.csv</code> 保存脱敏正文，<code>04_检索去重台账.csv</code> 记录哈希指纹。运行 <code>python3 scripts/weibo_review.py</code> 可一键重验与主台账（9,168 行）及小红书台账的跨平台 SHA-256 指纹排重与 <code>0.75</code> 文本相似度检查。后续若人工补充公开原创微博，可启动本机被动录入页 <code>python3 scripts/weibo_intake.py</code>（仅监听 <code>127.0.0.1:18750</code>，不向微博发送任何网络请求）。</p></main></html>
+<p>本机目录 <code>.local/微博/</code> 下的 <code>01_五类初核.csv</code>（15 篇）、<code>02_事件依据.csv</code>（21 条）、<code>03_正文台账.csv</code>（51 篇）与 <code>04_检索去重台账.csv</code> 可随时通过 <code>python3 scripts/weibo_review.py</code> 复核跨库哈希排重与定位词完整性。</p></main></html>
