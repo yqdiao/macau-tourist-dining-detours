@@ -31,6 +31,9 @@ graph, snaps = pedestrian_graph(osm,list(vertices.values()))
 to, back, direct = distance_arrays(graph,stops,list(shops.values()),snaps)
 old = {(r['itinerary_id'],r['restaurant_id']):float(r['min_detour_min']) for r in read(6) if r['itinerary_id'] in trios}
 results = []
+# Hold each itinerary’s original menu fixed for the within-meal comparison.
+comparison = {}
+all_shops = {}
 checked = 0
 for i,(a,b,shop) in trios.items():
     route = [(r['leg_start_order'],r['from_landmark_osm_id'],r['to_landmark_osm_id']) for r in legs[i]]
@@ -45,6 +48,11 @@ for i,(a,b,shop) in trios.items():
             checked+=1
     j = list(shops).index(shop)
     assert np.isfinite(leg[j])
+    assert day[j] <= 15
+    fixed = day <= 15
+    comparison[i] = (day[fixed], leg[fixed], int(fixed[:j].sum()), i in audit['diff'])
+    reachable = np.isfinite(day) & np.isfinite(leg)
+    all_shops[i] = (day[reachable], leg[reachable], int(reachable[:j].sum()), i in audit['diff'])
     if i in audit['pairs']:
         assert abs(audit['pairs'][i][1]-leg[j])<1e-5
     row = dict(itinerary=i,shop=shop,conflict=int(i in audit['diff']),day=day[j],leg=leg[j],

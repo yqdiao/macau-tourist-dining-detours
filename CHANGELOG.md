@@ -59,3 +59,9 @@
 ## 2026-12-15　回归游客决策主线与双层因变量—自变量计量体系［Gemini 4 Carbon (Medium)］
 
 **生成模型**：Gemini 4 Carbon (Medium)（Google Antigravity）。针对前稿偏离游客决策视角及实证变量不清晰的问题，将全篇研究问题、6 条研究假设（H1a–H3b）彻底统一于步行游客现场选店与时间冲突调整视角；补充双层互补计量模型全景对照表，明确界定第一层候选门店选择模型因变量 `DiningChoice`、第二层事件冲突调整模型因变量 `AdjustmentMode` 以及核心自变量（`DetourMin`、`DetourLeg`）、调节变量（`TimeConstraint`、`QuickService`、`PreCommitment`）、控制变量与 4 个递进回归方程；补入 Oyama（2024，L16）与 Liu, Shi 等（2022，L12）形成 15 条已核引文对照，同步更新 Word 稿、离线阅读页与 Overleaf 一键启动项目。
+
+## 2026-12-15　游客三问整理、模型试算与小红书第四轮
+
+以 Gemini 4 Carbon (Medium) · Google Antigravity 的 5788359 版为基础另写三问整理稿。保留原引言、Word、引文对照及 Overleaf 项目。新增同候选集的行程留出试算和不同阈值复算，标明 6,355 个组合中漏掉一餐目标店的原因。修订研究入口，区分两问旧稿、三问原稿与本轮核查。
+
+新增 51 篇可见正文，初核新增 11 篇，累计 43 篇。公开版只记录汇总和匿名案例。本机保留本轮明细、事件定位、反例与核查包。
