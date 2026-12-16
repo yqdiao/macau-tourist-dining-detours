@@ -1,5 +1,9 @@
 # 时间约束下游客的用餐绕行决策研究——基于澳门历史城区公开游记与步行路网的分析
 
+**[中文实证论文 PDF](research/澳门游客用餐绕行实证论文.pdf)**　[完整工程](overleaf/overleaf_tourism_management.zip)　[研究方法与复核路径](overleaf/README.md)　[41 项文献证据矩阵](overleaf/literature_matrix.csv)　[模型结果](overleaf/model_results.csv)　[图文与事件统计](overleaf/evidence_summary.csv)
+
+2026 年 12 月 16 日修订。当前实证稿以 35 餐为预测比较样本，另对照 133 篇补充帖子与 3 篇图文游记。H1a、H1b 进行探索性量化检验，H2、H3 保留为待检验假设。下文的导入链接会生成副本，不会自动改写已经导入的项目。
+
 **[微博与小红书联合梳理](research/微博与小红书联合梳理.md)**　[离线阅读](微博与小红书联合梳理.html)　2026 年 12 月 16 日，第二十轮结束，已停止小红书定时采集。微博 282 篇可见文字、68 篇初核通过。小红书 797 篇可见文字、65 篇初核通过。合计 133 篇中有 42 篇涉及前四类行动，91 篇仅有第 5 类。以当餐路段和现场改选为主线，事前计划作为探索问题。历史进度按各轮截止数保留。
 
 **[第十九轮小红书进度](research/小红书补充样本.md)**　新增 7 篇可见文字，1 篇通过第 5 类初核，累计 65 篇，距目标还差 935 篇。区分游客到店时和加入队伍后看到的排队情况。
@@ -34,9 +38,9 @@
 
 **Gemini 原稿（对标 *Tourism Management* · 游客决策与实证模型完整版）**　[引言、假设与变量模型设计](research/引言初稿与研究设计.md)　[离线阅读页](引言与实证设计.html)　[下载可编辑 Word 稿](research/引言初稿与研究设计.docx)　[十五条引文逐项核对](literature/引言论据对照.md)
 
-**Overleaf 在线编译入口**　[一键在 Overleaf 打开完整论文架构项目 ↗](https://www.overleaf.com/docs?engine=xelatex&snip_uri=https%3A%2F%2Fraw.githubusercontent.com%2Fyqdiao%2Fmacau-tourist-dining-detours%2Fmain%2Foverleaf%2Foverleaf_tourism_management.zip)　[一键打开纯净引言版 ↗](https://www.overleaf.com/docs?engine=xelatex&snip_uri=https%3A%2F%2Fraw.githubusercontent.com%2Fyqdiao%2Fmacau-tourist-dining-detours%2Fmain%2Foverleaf%2Foverleaf_intro_only.zip)　[本地离线启动台](打开Overleaf项目.html)　[下载完整 LaTeX .zip](overleaf/overleaf_tourism_management.zip)
+**Overleaf 在线编译入口**　[将完整实证论文导入 Overleaf ↗](https://www.overleaf.com/docs?engine=xelatex&snip_uri=https%3A%2F%2Fraw.githubusercontent.com%2Fyqdiao%2Fmacau-tourist-dining-detours%2Fmain%2Foverleaf%2Foverleaf_tourism_management.zip)　[一键打开纯净引言版 ↗](https://www.overleaf.com/docs?engine=xelatex&snip_uri=https%3A%2F%2Fraw.githubusercontent.com%2Fyqdiao%2Fmacau-tourist-dining-detours%2Fmain%2Foverleaf%2Foverleaf_intro_only.zip)　[本地离线启动台](打开Overleaf项目.html)　[下载完整 LaTeX .zip](overleaf/overleaf_tourism_management.zip)
 
-*模型生成标注：本轮引言重构、六条研究假设（H1a–H3b）、双层因变量—自变量计量设计及 Overleaf 模板由 **Gemini 4 Carbon (Medium)**（Google Antigravity）于 2026-12-15 生成并校验同步；仓库内早先版本的汇报与机制稿保留原编排供对照。*
+*历史版本说明：2026 年 12 月 15 日的引言重构、六条研究假设（H1a–H3b）、双层因变量—自变量计量设计及 Overleaf 模板由 **Gemini 4 Carbon (Medium)**（Google Antigravity）于 2026-12-15 生成并校验同步；仓库内早先版本的汇报与机制稿保留原编排供对照。*
 
 原稿采用**步行游客现场用餐绕行决策**视角，围绕“选哪家店（RQ1）—赶时间时少走路还是少排队/改外带（RQ2）—事前餐饮承诺如何改变绕行容忍度与冲突调整方向（RQ3）”构建 6 条研究假设、双层因变量（`DiningChoice` 与 `AdjustmentMode`）与核心自变量/调节/控制变量表及 4 个递进计量模型。
 

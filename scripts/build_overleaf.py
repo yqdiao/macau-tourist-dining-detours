@@ -1,4 +1,4 @@
-"""打包 Tourism Management (Elsevier elsarticle) Overleaf 源码包并生成一键打开启动页。"""
+"""打包 中文实证论文 Overleaf 源码包并生成一键打开启动页。"""
 import base64
 import io
 import zipfile
@@ -13,8 +13,8 @@ refs_bib = (ol_dir / 'references.bib').read_text(encoding='utf-8')
 latexmkrc = (ol_dir / 'latexmkrc').read_text(encoding='utf-8')
 
 intro_only_tex = (
-    main_tex.split(r'\appendix')[0]
-    + '\\bibliographystyle{elsarticle-harv}\n\\bibliography{references}\n\n\\end{document}\n'
+    main_tex.split(r'\section{文献综述}')[0]
+    + '\\bibliographystyle{plainnat}\n\\bibliography{references}\n\n\\end{document}\n'
 )
 
 
@@ -24,6 +24,10 @@ def make_zip(tex_source: str, out_path: Path) -> str:
         zf.writestr('main.tex', tex_source)
         zf.writestr('references.bib', refs_bib)
         zf.writestr('latexmkrc', latexmkrc)
+        if tex_source == main_tex:
+            for name in ('model_results.csv','literature_matrix.csv','evidence_summary.csv','README.md'):
+                zf.write(ol_dir / name, name)
+            zf.write(root / 'scripts' / 'paper_analysis.py','analysis.py')
     raw = buf.getvalue()
     out_path.write_bytes(raw)
     return 'data:application/zip;base64,' + base64.b64encode(raw).decode('ascii')
@@ -42,7 +46,7 @@ html_page = f"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>一键在 Overleaf 打开 · Tourism Management 论文项目</title>
+<title>一键在 Overleaf 打开 · 澳门用餐绕行实证研究</title>
 <style>
 *{{box-sizing:border-box}}
 body{{margin:0;background:#faf9f5;color:#202b2a;font:16px/1.75 system-ui,-apple-system,sans-serif}}
@@ -64,13 +68,13 @@ code{{background:#eef3f1;padding:2px 6px;border-radius:4px;font-size:.9em;word-b
 </head>
 <body>
 <main>
-  <small>Tourism Management (Elsevier elsarticle · XeLaTeX · Author–Year) ｜ 生成模型：Gemini 4 Carbon (Medium)</small>
+  <small>匿名中文研究稿 · XeLaTeX · 作者年份制 · 2026-12-16</small>
   <h1>时间约束下游客的用餐绕行决策研究 · Overleaf 启动台</h1>
-  <p>本版本由 <strong>Gemini 4 Carbon (Medium)</strong>（Google Antigravity）于 2026-12-15 生成同步，已内置 <code>main.tex</code>、15 条已核验文献 <code>references.bib</code> 及自动指定 XeLaTeX 编译器的 <code>latexmkrc</code>。下方按钮可通过 Overleaf 官方接口一键创建完整多文件项目。</p>
+  <p>完整稿包含 41 条文献、路网预测结果、变量表与图文复核结果。点击导入将创建新副本，已导入的项目请在账户项目列表中打开。</p>
 
   <div class="card">
-    <h2>方案一：完整论文架构稿（引言正文 + 15 条参考文献 + 全文六节结构 + H1–H3 假设 + 变量表与四个计量模型）</h2>
-    <p>适合与导师或合作者审阅整篇实证论文的游客决策主线、因变量/自变量/调节/控制变量体系及递进回归方程。</p>
+    <h2>完整实证稿与分析附表</h2>
+    <p>包括论文正文、参考文献、文献对照表、模型结果、证据汇总及分析脚本。</p>
     <div class="actions">
       <form action="https://www.overleaf.com/docs" method="post" target="_blank">
         <input type="hidden" name="snip_uri" value="{full_data_uri}">
@@ -83,8 +87,8 @@ code{{background:#eef3f1;padding:2px 6px;border-radius:4px;font-size:.9em;word-b
   </div>
 
   <div class="card">
-    <h2>方案二：期刊纯净正文版（仅标题摘要 + 引言正文 + 15 条作者年份制参考文献）</h2>
-    <p>剥离内部讨论附录，严格保留对标 <em>Tourism Management</em> 的正文引言结构与 <code>elsarticle-harv</code> 引文格式。</p>
+    <h2>标题、摘要和引言</h2>
+    <p>仅显示引言实际引用的书目。</p>
     <div class="actions">
       <form action="https://www.overleaf.com/docs" method="post" target="_blank">
         <input type="hidden" name="snip_uri" value="{intro_data_uri}">
